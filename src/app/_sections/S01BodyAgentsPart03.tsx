@@ -25,7 +25,7 @@ export default function S01BodyAgentsPart03() {
                 {" branded presentations"}
               </h1>
             </div>
-            <a id="w-node-a55b2987-8b75-06e1-1b6f-3dbbd2e1ae81-40ab0fc8" data-w-id="a55b2987-8b75-06e1-1b6f-3dbbd2e1ae81" style={{ opacity: "0" }} href="https://soft.reelly.io/sign-up" target="_blank" className="agents-hero-button-block _2 w-inline-block">
+            <a id="w-node-a55b2987-8b75-06e1-1b6f-3dbbd2e1ae81-40ab0fc8" data-w-id="a55b2987-8b75-06e1-1b6f-3dbbd2e1ae81" style={{ opacity: "0" }} href="https://app.reelly.ai/auth/signup" target="_blank" className="agents-hero-button-block _2 w-inline-block">
               <div className="agents-hero-tag-icon-20 w-embed">
                 <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                   {" "}

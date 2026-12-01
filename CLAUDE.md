@@ -24,7 +24,7 @@ Migration rules
 - Keep class names when editing Webflow markup; webflow.css and the interactions depend on them.
 - When a section is rebuilt as a clean React component, remove the scripts it no longer needs from that page's `scripts` list.
 - Use plain `<a>` links between legacy pages (the Webflow runtime needs a full page load).
-- The product app (sign in/up) is a separate site: soft.reelly.io.
+- The product app is a separate site: app.reelly.ai (sign in: /auth/login, sign up: /auth/signup).
 
 News (blog posts)
 - To add or edit a news post, follow `docs/NEWS.md` step by step: a post is a folder in `src/app/blog-posts/<slug>/` plus a card in every list that shows posts (`/blog`, home page, shared blog slider).

@@ -7,7 +7,7 @@ const faq: [string, string][] = [
   ["Can I find branded residences in Dubai off-plan?", "Yes. Turn on the Branded project filter to see only branded projects."],
   ["Which currencies can I use in a Sales Offer now?", "INR, AUD, CNY, PKR, SAR, SGD and KZT were added in this release, in the PDF and in the platform currency switcher."],
   ["Do the new filters work in Claude and ChatGPT?", "Yes. Project search through Reelly in Claude and ChatGPT supports the furnishing, branded project and down payment filters."],
-  ["Where do I find Reelly?", "On soft.reelly.io. Sign in and open the project search."],
+  ["Where do I find Reelly?", "On app.reelly.ai. Sign in and open the project search."],
 ];
 
 const jsonLd = [

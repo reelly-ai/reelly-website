@@ -129,7 +129,7 @@ export default function S01BodyAgentsPart05() {
                     <p className="agents-hero-paragraph">
                       A structured broker management tool that connects agents and developers, tracks performance, and ensures transparent rewards, helping professionals build stronger partnerships and scale off‑plan sales with confidence.
                     </p>
-                    <a href="https://soft.reelly.io/sign-up" target="_blank" className="agents-hero-button-block _2 w-inline-block">
+                    <a href="https://app.reelly.ai/auth/signup" target="_blank" className="agents-hero-button-block _2 w-inline-block">
                       <div className="agents-hero-tag-icon-20 w-embed">
                         <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                           {" "}
@@ -163,7 +163,7 @@ export default function S01BodyAgentsPart05() {
                     <p className="agents-hero-paragraph">
                       Comprehensive analytics that track agent activity, measure demand trends, and deliver actionable insights, helping professionals optimize strategies, strengthen performance, and align with real market needs.
                     </p>
-                    <a href="https://soft.reelly.io/sign-up" className="agents-hero-button-block _2 w-inline-block">
+                    <a href="https://app.reelly.ai/auth/signup" className="agents-hero-button-block _2 w-inline-block">
                       <div className="agents-hero-tag-icon-20 w-embed">
                         <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                           {" "}
@@ -197,7 +197,7 @@ export default function S01BodyAgentsPart05() {
                     <p className="agents-hero-paragraph">
                       A performance‑driven ranking system that highlights the most effective agents and agencies, providing transparency, motivating excellence, and helping professionals identify trusted partners for successful off‑plan sales.
                     </p>
-                    <a href="https://soft.reelly.io/sign-up" className="agents-hero-button-block _2 w-inline-block">
+                    <a href="https://app.reelly.ai/auth/signup" className="agents-hero-button-block _2 w-inline-block">
                       <div className="agents-hero-tag-icon-20 w-embed">
                         <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                           {" "}
@@ -231,7 +231,7 @@ export default function S01BodyAgentsPart05() {
                     <p className="agents-hero-paragraph">
                       Flexible project management tools that let developers publish new listings, set access levels, and connect with the right agents, ensuring secure distribution and efficient collaboration across the network
                     </p>
-                    <a href="https://soft.reelly.io/sign-up" className="agents-hero-button-block _2 w-inline-block">
+                    <a href="https://app.reelly.ai/auth/signup" className="agents-hero-button-block _2 w-inline-block">
                       <div className="agents-hero-tag-icon-20 w-embed">
                         <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                           {" "}
@@ -265,7 +265,7 @@ export default function S01BodyAgentsPart05() {
                     <p className="agents-hero-paragraph">
                       A reliable B2B ecosystem designed for professionals who work with UAE real estate, combining verified developers, structured data, and daily updates to simplify decision-making and accelerate deals.
                     </p>
-                    <a href="https://soft.reelly.io/sign-up" className="agents-hero-button-block _2 w-inline-block">
+                    <a href="https://app.reelly.ai/auth/signup" className="agents-hero-button-block _2 w-inline-block">
                       <div className="agents-hero-tag-icon-20 w-embed">
                         <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                           {" "}

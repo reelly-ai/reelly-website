@@ -23,12 +23,12 @@ export default function S01ForAgentSection() {
               WhatsApp
             </div>
           </a>
-          <a href="https://soft.reelly.io/sign-up" className="whatsapp_link_block black w-inline-block">
+          <a href="https://app.reelly.ai/auth/signup" className="whatsapp_link_block black w-inline-block">
             <div className="social-networks">
               Create account
             </div>
           </a>
-          <a href="https://soft.reelly.io/sign-in" className="whatsapp_link_block w-inline-block">
+          <a href="https://app.reelly.ai/auth/login" className="whatsapp_link_block w-inline-block">
             <div className="social-networks">
               Log in
             </div>
