@@ -311,7 +311,7 @@ export default function S01BodyAgentsPart06() {
                       Project launch organization
                     </div>
                   </div>
-                  <a data-w-id="58ede420-e510-40f9-e319-270f98528c61" style={{ opacity: "0" }} href="https://soft.reelly.io/sign-up" target="_blank" className="agents-tag-block link visible-desktop w-inline-block">
+                  <a data-w-id="58ede420-e510-40f9-e319-270f98528c61" style={{ opacity: "0" }} href="https://app.reelly.ai/auth/signup" target="_blank" className="agents-tag-block link visible-desktop w-inline-block">
                     <div className="agents-hero-tag-icon-20 w-embed">
                       <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                         {" "}
@@ -336,7 +336,7 @@ export default function S01BodyAgentsPart06() {
                     </div>
                   </a>
                 </div>
-                <a href="https://soft.reelly.io/sign-up" className="agents-tag-block link hidden-mobile w-inline-block">
+                <a href="https://app.reelly.ai/auth/signup" className="agents-tag-block link hidden-mobile w-inline-block">
                   <div className="agents-hero-tag-icon-20 w-embed">
                     <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                       {" "}

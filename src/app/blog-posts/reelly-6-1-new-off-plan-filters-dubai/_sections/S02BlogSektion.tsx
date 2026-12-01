@@ -240,7 +240,7 @@ export default function S02BlogSektion() {
                 How to try Reelly 6.1
               </h2>
               <p>
-                Open <a href="https://soft.reelly.io">soft.reelly.io</a>, go to the project search and open All filters. Try one real client brief: for example, a furnished unit in a branded project with a low down payment. Then create a Sales Offer in your client&apos;s currency and send it.
+                Open <a href="https://app.reelly.ai">app.reelly.ai</a>, go to the project search and open All filters. Try one real client brief: for example, a furnished unit in a branded project with a low down payment. Then create a Sales Offer in your client&apos;s currency and send it.
               </p>
               <p>
                 Reelly gives you project information to help you advise your client. Always check availability and terms with the developer before you make a promise.
@@ -276,7 +276,7 @@ export default function S02BlogSektion() {
                 Where do I find Reelly?
               </h3>
               <p>
-                On <a href="https://soft.reelly.io">soft.reelly.io</a>. Sign in and open the project search.
+                On <a href="https://app.reelly.ai">app.reelly.ai</a>. Sign in and open the project search.
               </p>
             </div>
             <div className="w-embed">

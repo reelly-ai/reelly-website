@@ -254,7 +254,7 @@ export default function Navbar2() {
               </ul>
             </div>
             <div className="nav-link-buttons">
-              <a href="https://soft.reelly.io/sign-in" target="_blank" className="nav-link-button purple-color w-inline-block">
+              <a href="https://app.reelly.ai/auth/login" target="_blank" className="nav-link-button purple-color w-inline-block">
                 <div className="code-embed-28 w-embed">
                   <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
                     {" "}
@@ -266,7 +266,7 @@ export default function Navbar2() {
                   Log in
                 </div>
               </a>
-              <a href="https://soft.reelly.io/sign-up" target="_blank" className="nav-link-button white purple-color w-inline-block">
+              <a href="https://app.reelly.ai/auth/signup" target="_blank" className="nav-link-button white purple-color w-inline-block">
                 <div>
                   Get started
                 </div>

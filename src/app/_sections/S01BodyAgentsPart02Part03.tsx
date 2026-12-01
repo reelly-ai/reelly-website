@@ -133,7 +133,7 @@ export default function S01BodyAgentsPart02Part03() {
                   <p className="agents-hero-paragraph">
                     A reliable B2B ecosystem designed for professionals working with UAE real estate, combining verified developers, structured data, and daily updates to simplify decision-making and accelerate deals.
                   </p>
-                  <a href="https://soft.reelly.io/sign-up" target="_blank" className="agents-hero-button-block _2 w-inline-block">
+                  <a href="https://app.reelly.ai/auth/signup" target="_blank" className="agents-hero-button-block _2 w-inline-block">
                     <div className="agents-hero-tag-icon-20 w-embed">
                       <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                         {" "}
@@ -167,7 +167,7 @@ export default function S01BodyAgentsPart02Part03() {
                   <p className="agents-hero-paragraph">
                     Smart commission tracking and automated contracts built for UAE real estate professionals, ensuring transparency, speed, and seamless collaboration across every deal.
                   </p>
-                  <a href="https://soft.reelly.io/sign-up" className="agents-hero-button-block _2 w-inline-block">
+                  <a href="https://app.reelly.ai/auth/signup" className="agents-hero-button-block _2 w-inline-block">
                     <div className="agents-hero-tag-icon-20 w-embed">
                       <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                         {" "}
@@ -201,7 +201,7 @@ export default function S01BodyAgentsPart02Part03() {
                   <p className="agents-hero-paragraph">
                     A powerful search engine with granular filters, enabling agents to compare prices, explore flexible payment plans, and instantly match clients with the right property.
                   </p>
-                  <a href="https://soft.reelly.io/sign-up" className="agents-hero-button-block _2 w-inline-block">
+                  <a href="https://app.reelly.ai/auth/signup" className="agents-hero-button-block _2 w-inline-block">
                     <div className="agents-hero-tag-icon-20 w-embed">
                       <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                         {" "}
@@ -235,7 +235,7 @@ export default function S01BodyAgentsPart02Part03() {
                   <p className="agents-hero-paragraph">
                     Real-time property availability combined with instant access to complete, verified brochures, empowering agents to present accurate details, build client trust, and accelerate every stage of the deal.
                   </p>
-                  <a href="https://soft.reelly.io/sign-up" className="agents-hero-button-block _2 w-inline-block">
+                  <a href="https://app.reelly.ai/auth/signup" className="agents-hero-button-block _2 w-inline-block">
                     <div className="agents-hero-tag-icon-20 w-embed">
                       <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                         {" "}
@@ -269,7 +269,7 @@ export default function S01BodyAgentsPart02Part03() {
                   <p className="agents-hero-paragraph">
                     Direct access to verified UAE agents, ensuring trustworthy communication, faster responses, and stronger collaboration across the real estate ecosystem.
                   </p>
-                  <a href="https://soft.reelly.io/sign-up" className="agents-hero-button-block _2 w-inline-block">
+                  <a href="https://app.reelly.ai/auth/signup" className="agents-hero-button-block _2 w-inline-block">
                     <div className="agents-hero-tag-icon-20 w-embed">
                       <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                         {" "}
@@ -303,7 +303,7 @@ export default function S01BodyAgentsPart02Part03() {
                   <p className="agents-hero-paragraph">
                     Calendar of new launches and important events of the Dubai real estate market, helping professionals stay informed about upcoming projects, offline events, and key industry milestones.
                   </p>
-                  <a href="https://soft.reelly.io/sign-up" className="agents-hero-button-block _2 w-inline-block">
+                  <a href="https://app.reelly.ai/auth/signup" className="agents-hero-button-block _2 w-inline-block">
                     <div className="agents-hero-tag-icon-20 w-embed">
                       <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                         {" "}

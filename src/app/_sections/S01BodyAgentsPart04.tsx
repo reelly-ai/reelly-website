@@ -11,7 +11,7 @@ export default function S01BodyAgentsPart04() {
               <p className="agents-hero-paragraph">
                 A reliable B2B ecosystem designed for professionals who work with UAE real estate, combining verified developers, structured data, and daily updates to simplify decision-making and accelerate deals.
               </p>
-              <a href="https://soft.reelly.io/sign-up" className="agents-hero-button-block gragient _1 w-inline-block">
+              <a href="https://app.reelly.ai/auth/signup" className="agents-hero-button-block gragient _1 w-inline-block">
                 <div className="button-black">
                   <div className="agents-hero-tag-icon-20 w-embed">
                     <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">

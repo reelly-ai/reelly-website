@@ -34,7 +34,7 @@ export default function S01BodyAgentsPart01() {
               </p>
             </div>
             <div data-w-id="82fb3a6f-3331-6245-0ea9-3eda58d13aac" style={{ opacity: "0", WebkitTransform: "translate3d(0, 10px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", MozTransform: "translate3d(0, 10px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", msTransform: "translate3d(0, 10px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", transform: "translate3d(0, 10px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" }} className="agents-hero-buttons-block">
-              <a href="https://soft.reelly.io/sign-up" target="_blank" className="agents-hero-button-block w-inline-block">
+              <a href="https://app.reelly.ai/auth/signup" target="_blank" className="agents-hero-button-block w-inline-block">
                 <div className="agents-hero-tag-icon-20 w-embed">
                   <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                     {" "}
@@ -58,7 +58,7 @@ export default function S01BodyAgentsPart01() {
                   Get started for Free
                 </div>
               </a>
-              <a href="https://soft.reelly.io/sign-in" target="_blank" className="agents-hero-button-block gragient w-inline-block">
+              <a href="https://app.reelly.ai/auth/login" target="_blank" className="agents-hero-button-block gragient w-inline-block">
                 <div className="button-black blue">
                   <div className="agents-hero-tag-icon-20 w-embed">
                     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
