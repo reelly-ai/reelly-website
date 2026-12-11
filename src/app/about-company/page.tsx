@@ -6,14 +6,17 @@ import Footer from "@/components/webflow/Footer";
 
 export const metadata: Metadata = {
   "alternates": { "canonical": "/about-company" },
-  "title": "Proptech",
+  "title": "About Reelly: B2B Off-Plan Platform in the UAE",
+  "description": "Reelly is a professional B2B platform that connects real estate agents and developers into a unified sales operating system.",
   "openGraph": {
-    "title": "Proptech",
+    "title": "About Reelly: B2B Off-Plan Platform in the UAE",
+    "description": "Reelly is a professional B2B platform that connects real estate agents and developers into a unified sales operating system.",
     "type": "website"
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Proptech"
+    "title": "About Reelly: B2B Off-Plan Platform in the UAE",
+    "description": "Reelly is a professional B2B platform that connects real estate agents and developers into a unified sales operating system."
   }
 };
 

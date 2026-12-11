@@ -19,9 +19,9 @@ export default function S01BlogSektion() {
                 Updated
               </div>
             </div>
-            <div className="blog-text-1">
+            <h1 className="blog-text-1">
               We are launching a new technology to the market
-            </div>
+            </h1>
             <div className="w-richtext">
               <p>
                 A tool that allows every user to create their own AI Agent that can think and act.

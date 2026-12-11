@@ -10,13 +10,17 @@ import S03WEmbed from "./_sections/S03WEmbed";
 export const metadata: Metadata = {
   "alternates": { "canonical": "/blog-posts/founder-of-the-year---middle-east-finalists-announced" },
   "title": "Founder of the Year – Middle East Finalists Announced",
-  "description": "Middle East nominations are closed — Regional Finalists for Founder of the Year are announced, kicking off the next phase toward the global stage‍",
+  "description": "Middle East nominations are closed — Regional Finalists for Founder of the Year are announced, kicking off the next phase toward the global stage",
   "openGraph": {
     "title": "Founder of the Year – Middle East Finalists Announced",
+    "description": "Middle East nominations are closed — Regional Finalists for Founder of the Year are announced, kicking off the next phase toward the global stage",
     "images": [
       "/cdn/62a47d8c21acef8236283091/699fb5b795bd06dd5bff1c3f_Rectangle-144503.png"
     ],
-    "type": "website"
+    "url": "/blog-posts/founder-of-the-year---middle-east-finalists-announced",
+    "siteName": "Reelly",
+    "publishedTime": "2026-02-26",
+    "type": "article"
   },
   "twitter": {
     "card": "summary_large_image",

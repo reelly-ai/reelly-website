@@ -6,14 +6,17 @@ import Footer from "@/components/webflow/Footer";
 
 export const metadata: Metadata = {
   "alternates": { "canonical": "/agent" },
-  "title": "For_agent",
+  "title": "Off-Plan Platform for Dubai Real Estate Agents | Reelly",
+  "description": "All information about the off-plan market in Dubai on one platform, with a sales offer in one click that includes the agent's contact.",
   "openGraph": {
-    "title": "For_agent",
+    "title": "Off-Plan Platform for Dubai Real Estate Agents | Reelly",
+    "description": "All information about the off-plan market in Dubai on one platform, with a sales offer in one click that includes the agent's contact.",
     "type": "website"
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "For_agent"
+    "title": "Off-Plan Platform for Dubai Real Estate Agents | Reelly",
+    "description": "All information about the off-plan market in Dubai on one platform, with a sales offer in one click that includes the agent's contact."
   }
 };
 

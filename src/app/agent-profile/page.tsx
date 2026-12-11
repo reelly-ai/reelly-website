@@ -4,6 +4,7 @@ import S01Navbar from "./_sections/S01Navbar";
 import S02Navbar from "./_sections/S02Navbar";
 
 export const metadata: Metadata = {
+  "robots": { "index": false, "follow": true },
   "alternates": { "canonical": "/agent-profile" },
   "title": "Agent Profile",
   "openGraph": {

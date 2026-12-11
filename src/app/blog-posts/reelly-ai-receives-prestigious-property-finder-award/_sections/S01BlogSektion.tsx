@@ -19,9 +19,9 @@ export default function S01BlogSektion() {
                 Awards
               </div>
             </div>
-            <div className="blog-text-1">
+            <h1 className="blog-text-1">
               Reelly AI Receives Prestigious Property Finder Award
-            </div>
+            </h1>
             <div className="w-richtext">
               <p>
                 Reelly AI has been honored with one of the UAE’s most prestigious awards in the real estate sector — recognition from Property Finder in its category.

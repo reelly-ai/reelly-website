@@ -2,19 +2,23 @@ import type { Metadata } from "next";
 import LegacyWebflow, { type LegacyPage } from "@/components/LegacyWebflow";
 import Navbar3 from "@/components/webflow/Navbar3";
 import S01BlogSection from "./_sections/S01BlogSection";
+import AllPosts from "./_sections/AllPosts";
 import S02AgentsSection from "./_sections/S02AgentsSection";
 import Footer from "@/components/webflow/Footer";
 
 export const metadata: Metadata = {
   "alternates": { "canonical": "/blog" },
-  "title": "Blog",
+  "title": "Reelly Blog: Product Updates and UAE Off-Plan News",
+  "description": "Explore the latest updates on Reelly’s product development and insights into the evolving off-plan real estate market.",
   "openGraph": {
-    "title": "Blog",
+    "title": "Reelly Blog: Product Updates and UAE Off-Plan News",
+    "description": "Explore the latest updates on Reelly’s product development and insights into the evolving off-plan real estate market.",
     "type": "website"
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Blog"
+    "title": "Reelly Blog: Product Updates and UAE Off-Plan News",
+    "description": "Explore the latest updates on Reelly’s product development and insights into the evolving off-plan real estate market."
   }
 };
 
@@ -100,6 +104,7 @@ export default function Page() {
     <div className={page.bodyClass}>
       <Navbar3 />
       <S01BlogSection />
+      <AllPosts />
       <S02AgentsSection />
       <Footer />
       <LegacyWebflow {...page} />

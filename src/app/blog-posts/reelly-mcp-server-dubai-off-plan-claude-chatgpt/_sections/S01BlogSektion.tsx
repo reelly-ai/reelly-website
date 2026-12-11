@@ -19,9 +19,9 @@ export default function S01BlogSektion() {
                 Product
               </div>
             </div>
-            <div className="blog-text-1">
+            <h1 className="blog-text-1">
               Reelly MCP Server Is Live: Search Dubai Off-Plan Projects Inside Claude and ChatGPT
-            </div>
+            </h1>
             <div className="w-richtext">
               <p>
                 Reelly now runs an MCP server, so UAE brokers can connect Reelly to Claude or ChatGPT and ask about off-plan projects in plain language. You get project search, comparison, payment plans and a client-ready PDF without leaving the chat.

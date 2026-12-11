@@ -6,14 +6,17 @@ import Footer from "@/components/webflow/Footer";
 
 export const metadata: Metadata = {
   "alternates": { "canonical": "/contact-us" },
-  "title": "Contact us",
+  "title": "Contact Reelly | Dubai",
+  "description": "Get in touch with the Reelly team in Dubai International Financial Centre: WhatsApp, phone or contact form.",
   "openGraph": {
-    "title": "Contact us",
+    "title": "Contact Reelly | Dubai",
+    "description": "Get in touch with the Reelly team in Dubai International Financial Centre: WhatsApp, phone or contact form.",
     "type": "website"
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Contact us"
+    "title": "Contact Reelly | Dubai",
+    "description": "Get in touch with the Reelly team in Dubai International Financial Centre: WhatsApp, phone or contact form."
   }
 };
 

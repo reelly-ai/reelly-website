@@ -13,10 +13,14 @@ export const metadata: Metadata = {
   "description": "Reelly has been officially recognized among the Top 10 Market Makers at PropTech Connect in Dubai — a key milestone in the company’s global proptech growth.",
   "openGraph": {
     "title": "Reelly in Top 10 at PropTech Connect",
+    "description": "Reelly has been officially recognized among the Top 10 Market Makers at PropTech Connect in Dubai — a key milestone in the company’s global proptech growth.",
     "images": [
       "/cdn/62a47d8c21acef8236283091/699fb7a9db8a2b2d5f399f6e_Rectangle-144505.png"
     ],
-    "type": "website"
+    "url": "/blog-posts/reelly-in-top-10-at-proptech-connect",
+    "siteName": "Reelly",
+    "publishedTime": "2026-02-26",
+    "type": "article"
   },
   "twitter": {
     "card": "summary_large_image",

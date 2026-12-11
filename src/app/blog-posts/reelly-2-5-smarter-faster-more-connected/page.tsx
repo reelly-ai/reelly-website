@@ -9,18 +9,22 @@ import S03WEmbed from "./_sections/S03WEmbed";
 
 export const metadata: Metadata = {
   "alternates": { "canonical": "/blog-posts/reelly-2-5-smarter-faster-more-connected" },
-  "title": "Reelly 2.5  Smarter, Faster, More Connected",
+  "title": "Reelly 2.5  Smarter, Faster, More Connected",
   "description": "Enhanced payment logic, flexible sales offers, and direct developer contact for seamless project workflows.",
   "openGraph": {
-    "title": "Reelly 2.5  Smarter, Faster, More Connected",
+    "title": "Reelly 2.5  Smarter, Faster, More Connected",
+    "description": "Enhanced payment logic, flexible sales offers, and direct developer contact for seamless project workflows.",
     "images": [
       "/cdn/62a47d8c21acef8236283091/699fbd42bea832bea78ae276_Rectangle-144500.png"
     ],
-    "type": "website"
+    "url": "/blog-posts/reelly-2-5-smarter-faster-more-connected",
+    "siteName": "Reelly",
+    "publishedTime": "2026-02-27",
+    "type": "article"
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Reelly 2.5  Smarter, Faster, More Connected",
+    "title": "Reelly 2.5  Smarter, Faster, More Connected",
     "images": [
       "/cdn/62a47d8c21acef8236283091/699fbd42bea832bea78ae276_Rectangle-144500.png"
     ]

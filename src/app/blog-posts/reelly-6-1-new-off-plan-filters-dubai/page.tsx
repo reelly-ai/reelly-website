@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     "images": [
       "/news/reelly-6-1-new-off-plan-filters-dubai/cover.jpg"
     ],
+    "url": "/blog-posts/reelly-6-1-new-off-plan-filters-dubai",
+    "siteName": "Reelly",
+    "publishedTime": "2026-11-27",
     "type": "article"
   },
   "twitter": {

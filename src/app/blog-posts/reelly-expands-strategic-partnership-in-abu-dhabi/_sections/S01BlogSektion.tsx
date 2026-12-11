@@ -19,9 +19,9 @@ export default function S01BlogSektion() {
                 Partnership
               </div>
             </div>
-            <div className="blog-text-1">
+            <h1 className="blog-text-1">
               Reelly Expands Strategic Partnership in Abu Dhabi
-            </div>
+            </h1>
             <div className="w-richtext">
               <p>
                 Reelly is expanding in Abu Dhabi, strengthening ties with Ohana Development as part of its strategy to build direct partnerships with leading UAE developers.

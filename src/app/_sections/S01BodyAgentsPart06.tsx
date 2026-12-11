@@ -15,7 +15,7 @@ export default function S01BodyAgentsPart06() {
                           Loai Al Fakir
                         </div>
                         <div className="ambassador-coach-position-5">
-                          СЕО Provident
+                          CEO Provident
                         </div>
                       </div>
                       <div className="ambassador-coach-line-card-4"></div>
@@ -31,7 +31,7 @@ export default function S01BodyAgentsPart06() {
                           Qurat Ul Ain
                         </div>
                         <div className="ambassador-coach-position-5">
-                          СЕО Drehomes Real Estate
+                          CEO Drehomes Real Estate
                         </div>
                       </div>
                       <div className="ambassador-coach-line-card-4"></div>
@@ -63,7 +63,7 @@ export default function S01BodyAgentsPart06() {
                           Arian Ajdari
                         </div>
                         <div className="ambassador-coach-position-5">
-                          СЕО Eminence Real Estate
+                          CEO Eminence Real Estate
                         </div>
                       </div>
                       <div className="ambassador-coach-line-card-4"></div>
@@ -79,7 +79,7 @@ export default function S01BodyAgentsPart06() {
                           Simon Baker
                         </div>
                         <div className="ambassador-coach-position-5">
-                          СЕО Haus &amp; Haus
+                          CEO Haus &amp; Haus
                         </div>
                       </div>
                       <div className="ambassador-coach-line-card-4"></div>

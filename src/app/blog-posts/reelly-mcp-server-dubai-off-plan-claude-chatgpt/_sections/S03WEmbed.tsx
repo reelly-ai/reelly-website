@@ -40,15 +40,6 @@ const jsonLd = [
 export default function S03WEmbed() {
   return (
     <div className="w-embed">
-      <meta property="og:title" content="Reelly MCP Server: Dubai Off-Plan Data in Claude & ChatGPT" />
-      {" "}
-      <meta property="og:description" content="Ask Claude or ChatGPT about UAE off-plan projects, prices and payment plans. Reelly MCP server: 2,300+ projects, 500+ developers. Start free." />
-      {" "}
-      <meta property="og:image" content={`/news/${SLUG}/cover.jpg`} />
-      {" "}
-      <meta property="og:url" content={SLUG} />
-      {" "}
-      <meta property="og:type" content="article" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     </div>
   );

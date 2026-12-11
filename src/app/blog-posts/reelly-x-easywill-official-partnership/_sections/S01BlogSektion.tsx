@@ -19,9 +19,9 @@ export default function S01BlogSektion() {
                 Partnership
               </div>
             </div>
-            <div className="blog-text-1">
+            <h1 className="blog-text-1">
               Reelly × Easywill: Official Partnership
-            </div>
+            </h1>
             <div className="w-richtext">
               <p>
                 Reelly × Easywill — an official partnership enabling your clients to create legally compliant UAE wills through a fully guided, online process.

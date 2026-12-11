@@ -40,15 +40,6 @@ const jsonLd = [
 export default function S03WEmbed() {
   return (
     <div className="w-embed">
-      <meta property="og:title" content="Reelly 6.1: New Off-Plan Filters for Dubai Brokers" />
-      {" "}
-      <meta property="og:description" content="New off-plan filters, seven more Sales Offer currencies and a smoother Claude and ChatGPT connection. See what Reelly 6.1 changes for agents." />
-      {" "}
-      <meta property="og:image" content={`/news/${SLUG}/cover.jpg`} />
-      {" "}
-      <meta property="og:url" content={SLUG} />
-      {" "}
-      <meta property="og:type" content="article" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     </div>
   );

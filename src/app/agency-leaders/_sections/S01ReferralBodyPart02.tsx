@@ -40,7 +40,7 @@ export default function S01ReferralBodyPart02() {
                   </div>
                   <div className="ambassador-coach-line-card-4"></div>
                   <div className="ambassador-coach-position-4">
-                    СЕО
+                    CEO
                     <br />
                     Eminence Real Estate
                   </div>
@@ -56,7 +56,7 @@ export default function S01ReferralBodyPart02() {
                   </div>
                   <div className="ambassador-coach-line-card-4"></div>
                   <div className="ambassador-coach-position-4">
-                    СЕО
+                    CEO
                     <br />
                     Drehomes Real Estate
                   </div>
@@ -86,7 +86,7 @@ export default function S01ReferralBodyPart02() {
                   </div>
                   <div className="ambassador-coach-line-card-4"></div>
                   <div className="ambassador-coach-position-4">
-                    {"СЕО "}
+                    {"CEO "}
                     <br />
                     Provident
                   </div>
@@ -182,7 +182,7 @@ export default function S01ReferralBodyPart02() {
                   </div>
                   <div className="ambassador-coach-line-card-4"></div>
                   <div className="ambassador-coach-position-4">
-                    {"СЕО "}
+                    {"CEO "}
                     <br />
                     Haus &amp; Haus
                   </div>
@@ -305,7 +305,7 @@ export default function S01ReferralBodyPart02() {
                   </div>
                   <div className="ambassador-coach-line-card-4"></div>
                   <div className="ambassador-coach-position-4">
-                    СЕО
+                    CEO
                     <br />
                     Eminence Real Estate
                   </div>
@@ -415,7 +415,7 @@ export default function S01ReferralBodyPart02() {
                   </div>
                   <div className="ambassador-coach-line-card-4"></div>
                   <div className="ambassador-coach-position-4">
-                    {"СЕО "}
+                    {"CEO "}
                     <br />
                     Haus &amp; Haus
                   </div>
@@ -447,7 +447,7 @@ export default function S01ReferralBodyPart02() {
                   </div>
                   <div className="ambassador-coach-line-card-4"></div>
                   <div className="ambassador-coach-position-4">
-                    {"СЕО "}
+                    {"CEO "}
                     <br />
                     Provident
                   </div>
@@ -759,7 +759,7 @@ export default function S01ReferralBodyPart02() {
                     </div>
                     <div className="ambassador-coach-line-card-4"></div>
                     <div className="ambassador-coach-position-4">
-                      СЕО
+                      CEO
                       <br />
                       Eminence Real Estate
                     </div>
@@ -795,7 +795,7 @@ export default function S01ReferralBodyPart02() {
                     </div>
                     <div className="ambassador-coach-line-card-4"></div>
                     <div className="ambassador-coach-position-4">
-                      {"СЕО "}
+                      {"CEO "}
                       <br />
                       Provident
                     </div>
@@ -903,7 +903,7 @@ export default function S01ReferralBodyPart02() {
                     </div>
                     <div className="ambassador-coach-line-card-4"></div>
                     <div className="ambassador-coach-position-4">
-                      {"СЕО "}
+                      {"CEO "}
                       <br />
                       Haus &amp; Haus
                     </div>

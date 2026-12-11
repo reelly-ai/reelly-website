@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     "images": [
       "/news/reelly-chatgpt-plugin-uae-off-plan/cover.jpg"
     ],
+    "url": "/blog-posts/reelly-chatgpt-plugin-uae-off-plan",
+    "siteName": "Reelly",
+    "publishedTime": "2026-12-11",
     "type": "article"
   },
   "twitter": {

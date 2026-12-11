@@ -30,61 +30,6 @@ export default function S02BlogSektion() {
                 March 25, 2026
               </div>
             </div>
-            <div className="blog-table-contents-block">
-              <div>
-                Table of contents
-              </div>
-              <div className="blog-content-block">
-                <div className="blog-contents-block">
-                  <div className="blog-time-code w-embed">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
-                      {" "}
-                      <path d="M4.5 9L7.5 6L4.5 3" stroke="#71717A" strokeWidth="1.33" strokeLinecap="round" strokeLinejoin="round"></path>
-                      {" "}
-                    </svg>
-                  </div>
-                  <div>
-                    Payment Logic
-                  </div>
-                </div>
-                <div className="blog-contents-block">
-                  <div className="blog-time-code w-embed">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
-                      {" "}
-                      <path d="M4.5 9L7.5 6L4.5 3" stroke="#71717A" strokeWidth="1.33" strokeLinecap="round" strokeLinejoin="round"></path>
-                      {" "}
-                    </svg>
-                  </div>
-                  <div>
-                    Payment Logic
-                  </div>
-                </div>
-                <div className="blog-contents-block">
-                  <div className="blog-time-code w-embed">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
-                      {" "}
-                      <path d="M4.5 9L7.5 6L4.5 3" stroke="#71717A" strokeWidth="1.33" strokeLinecap="round" strokeLinejoin="round"></path>
-                      {" "}
-                    </svg>
-                  </div>
-                  <div>
-                    Payment Logic
-                  </div>
-                </div>
-                <div className="blog-contents-block">
-                  <div className="blog-time-code w-embed">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
-                      {" "}
-                      <path d="M4.5 9L7.5 6L4.5 3" stroke="#71717A" strokeWidth="1.33" strokeLinecap="round" strokeLinejoin="round"></path>
-                      {" "}
-                    </svg>
-                  </div>
-                  <div>
-                    Payment Logic
-                  </div>
-                </div>
-              </div>
-            </div>
             <div className="blog-share-block">
               <div>
                 Share
@@ -148,7 +93,7 @@ export default function S02BlogSektion() {
                 </strong>
               </h3>
               <p>
-                DPS (Dubai Property Show) is a unified space where projects from more than 60% of developers are представлені.
+                DPS (Dubai Property Show) is a unified space where projects from more than 60% of developers are presented.
               </p>
               <p>
                 It includes sales offices of developers such as:

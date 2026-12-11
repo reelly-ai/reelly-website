@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     "images": [
       "/news/reelly-mcp-server-dubai-off-plan-claude-chatgpt/cover.jpg"
     ],
+    "url": "/blog-posts/reelly-mcp-server-dubai-off-plan-claude-chatgpt",
+    "siteName": "Reelly",
+    "publishedTime": "2026-11-27",
     "type": "article"
   },
   "twitter": {

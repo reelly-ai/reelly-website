@@ -4,9 +4,9 @@ export default function AgentsSection() {
       <div className="w-layout-blockcontainer agents-containers w-container">
         <div className="agents-blog-block">
           <div className="agents-blog-slider-butoon-txt">
-            <h1 data-w-id="6c59e54c-147c-57a0-9c80-3bd26bf63177" style={{ opacity: "0" }} className="agents-hero-h2 left _28 _9">
+            <h2 data-w-id="6c59e54c-147c-57a0-9c80-3bd26bf63177" style={{ opacity: "0" }} className="agents-hero-h2 left _28 _9">
               Our articles for startups &amp; peoples
-            </h1>
+            </h2>
             <div className="agents-blog-slider-butoons">
               <div id="prev-btn" className="agents-blog-slider-butoon">
                 <div className="code-embed-29 w-embed">

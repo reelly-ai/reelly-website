@@ -5,14 +5,17 @@ import S02PageLoader from "./_sections/S02PageLoader";
 
 export const metadata: Metadata = {
   "alternates": { "canonical": "/agency-leaders" },
-  "title": "Agency Leaders",
+  "title": "Refer Investors to Tier-1 UAE Agencies | Reelly",
+  "description": "Reelly connects your investor network with Tier-1 real estate agencies and verified agents in the UAE, with full transparency from first contact to payout.",
   "openGraph": {
-    "title": "Agency Leaders",
+    "title": "Refer Investors to Tier-1 UAE Agencies | Reelly",
+    "description": "Reelly connects your investor network with Tier-1 real estate agencies and verified agents in the UAE, with full transparency from first contact to payout.",
     "type": "website"
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Agency Leaders"
+    "title": "Refer Investors to Tier-1 UAE Agencies | Reelly",
+    "description": "Reelly connects your investor network with Tier-1 real estate agencies and verified agents in the UAE, with full transparency from first contact to payout."
   }
 };
 

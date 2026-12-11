@@ -19,9 +19,9 @@ export default function S01BlogSektion() {
                 Awards
               </div>
             </div>
-            <div className="blog-text-1">
+            <h1 className="blog-text-1">
               Reelly in Top 10 at PropTech Connect
-            </div>
+            </h1>
             <div className="w-richtext">
               <p>
                 Reelly has been officially recognized among the Top 10 Market Makers at PropTech Connect in Dubai — a key milestone in the company’s global proptech growth.

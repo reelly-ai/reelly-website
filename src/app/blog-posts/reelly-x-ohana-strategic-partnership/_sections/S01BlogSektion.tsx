@@ -19,9 +19,9 @@ export default function S01BlogSektion() {
                 Partnership
               </div>
             </div>
-            <div className="blog-text-1">
+            <h1 className="blog-text-1">
               Reelly × Ohana: Strategic Partnership
-            </div>
+            </h1>
             <div className="w-richtext">
               <p>
                 This collaboration is about building a structured and scalable sales infrastructure for all shareholders.

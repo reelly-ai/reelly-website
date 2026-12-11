@@ -127,7 +127,7 @@ export default function S02DivPart03() {
             <div className="opportunitis-check-block">
               <img src="/cdn/6297c98631a984c162542adb/68e40da60dcbc50cc6cba3a7_CirclePlus.svg" loading="lazy" alt="" className="pracing-img" />
               <div>
-                ОАЕ
+                UAE
               </div>
             </div>
           </div>
@@ -264,7 +264,7 @@ export default function S02DivPart03() {
             <div className="opportunitis-check-block">
               <img src="/cdn/6297c98631a984c162542adb/68e40da60dcbc50cc6cba3a7_CirclePlus.svg" loading="lazy" alt="" className="pracing-img" />
               <div>
-                ОАЕ
+                UAE
               </div>
             </div>
           </div>

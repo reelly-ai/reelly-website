@@ -30,61 +30,6 @@ export default function S02BlogSektion() {
                 April 13, 2026
               </div>
             </div>
-            <div className="blog-table-contents-block">
-              <div>
-                Table of contents
-              </div>
-              <div className="blog-content-block">
-                <div className="blog-contents-block">
-                  <div className="blog-time-code w-embed">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
-                      {" "}
-                      <path d="M4.5 9L7.5 6L4.5 3" stroke="#71717A" strokeWidth="1.33" strokeLinecap="round" strokeLinejoin="round"></path>
-                      {" "}
-                    </svg>
-                  </div>
-                  <div>
-                    Payment Logic
-                  </div>
-                </div>
-                <div className="blog-contents-block">
-                  <div className="blog-time-code w-embed">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
-                      {" "}
-                      <path d="M4.5 9L7.5 6L4.5 3" stroke="#71717A" strokeWidth="1.33" strokeLinecap="round" strokeLinejoin="round"></path>
-                      {" "}
-                    </svg>
-                  </div>
-                  <div>
-                    Payment Logic
-                  </div>
-                </div>
-                <div className="blog-contents-block">
-                  <div className="blog-time-code w-embed">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
-                      {" "}
-                      <path d="M4.5 9L7.5 6L4.5 3" stroke="#71717A" strokeWidth="1.33" strokeLinecap="round" strokeLinejoin="round"></path>
-                      {" "}
-                    </svg>
-                  </div>
-                  <div>
-                    Payment Logic
-                  </div>
-                </div>
-                <div className="blog-contents-block">
-                  <div className="blog-time-code w-embed">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
-                      {" "}
-                      <path d="M4.5 9L7.5 6L4.5 3" stroke="#71717A" strokeWidth="1.33" strokeLinecap="round" strokeLinejoin="round"></path>
-                      {" "}
-                    </svg>
-                  </div>
-                  <div>
-                    Payment Logic
-                  </div>
-                </div>
-              </div>
-            </div>
             <div className="blog-share-block">
               <div>
                 Share
@@ -137,7 +82,7 @@ export default function S02BlogSektion() {
                 Over the past 6 months, my team and I have been actively building this AI agent product. The first step was integrating it into my own sales department. And only after I saw strong, real results, I decided to scale this product and open it to our entire community of brokers and developers.
               </p>
               <p>
-                Anyone will be able to set up their own agent самостоятельно or with the support of our integration team.
+                Anyone will be able to set up their own agent independently or with the support of our integration team.
               </p>
               <p>
                 All our corporate subscribers will get access to a private chat, where every week we will share accumulated experience and review real cases. We will also host weekly live calls, demonstrating real results from other agencies in real time — so every participant can apply these insights directly to their own business.

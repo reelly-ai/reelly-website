@@ -19,9 +19,9 @@ export default function S01BlogSektion() {
                 Updated
               </div>
             </div>
-            <div className="blog-text-1">
+            <h1 className="blog-text-1">
               Reelly 2.5 Smarter, Faster, More Connected
-            </div>
+            </h1>
             <div className="w-richtext">
               <p>
                 Enhanced payment logic, flexible sales offers, and direct developer contact for seamless project workflows.
