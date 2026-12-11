@@ -19,9 +19,9 @@ export default function S01BlogSektion() {
                 Awards
               </div>
             </div>
-            <div className="blog-text-1">
+            <h1 className="blog-text-1">
               Founder of the Year – Middle East Finalists Announced
-            </div>
+            </h1>
             <div className="w-richtext">
               <p>
                 Middle East nominations are closed — Regional Finalists for Founder of the Year are announced, kicking off the next phase toward the global stage

@@ -7,14 +7,17 @@ import Footer from "@/components/webflow/Footer";
 
 export const metadata: Metadata = {
   "alternates": { "canonical": "/agency" },
-  "title": "Agency",
+  "title": "White Label Off-Plan Platform for Agencies | Reelly",
+  "description": "A one-stop solution for real estate agencies to run off-plan sales through a White Label model.",
   "openGraph": {
-    "title": "Agency",
+    "title": "White Label Off-Plan Platform for Agencies | Reelly",
+    "description": "A one-stop solution for real estate agencies to run off-plan sales through a White Label model.",
     "type": "website"
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Agency"
+    "title": "White Label Off-Plan Platform for Agencies | Reelly",
+    "description": "A one-stop solution for real estate agencies to run off-plan sales through a White Label model."
   }
 };
 

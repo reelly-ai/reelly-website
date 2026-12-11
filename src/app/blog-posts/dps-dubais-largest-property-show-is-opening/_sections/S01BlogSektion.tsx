@@ -19,9 +19,9 @@ export default function S01BlogSektion() {
                 Developers
               </div>
             </div>
-            <div className="blog-text-1">
+            <h1 className="blog-text-1">
               DPS: Dubai’s Largest Property Show is Opening
-            </div>
+            </h1>
             <div className="w-richtext">
               <p>
                 The Dubai real estate market has long been waiting for an offline realization of Reelly’s concept — a space where sales offices of multiple developers are located in one place.

@@ -6,14 +6,17 @@ import Footer from "@/components/webflow/Footer";
 
 export const metadata: Metadata = {
   "alternates": { "canonical": "/careers" },
-  "title": "Careers",
+  "title": "Careers at Reelly, PropTech Company in Dubai",
+  "description": "Join the Reelly team and help build a PropTech product for real estate agents and developers.",
   "openGraph": {
-    "title": "Careers",
+    "title": "Careers at Reelly, PropTech Company in Dubai",
+    "description": "Join the Reelly team and help build a PropTech product for real estate agents and developers.",
     "type": "website"
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Careers"
+    "title": "Careers at Reelly, PropTech Company in Dubai",
+    "description": "Join the Reelly team and help build a PropTech product for real estate agents and developers."
   }
 };
 

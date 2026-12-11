@@ -13,10 +13,14 @@ export const metadata: Metadata = {
   "description": "Reelly AI has been honored with one of the UAE’s most prestigious awards in the real estate sector — recognition from Property Finder in its category.",
   "openGraph": {
     "title": "Reelly AI Receives Prestigious Property Finder Award",
+    "description": "Reelly AI has been honored with one of the UAE’s most prestigious awards in the real estate sector — recognition from Property Finder in its category.",
     "images": [
       "/cdn/62a47d8c21acef8236283091/699fbb3de27fca046f04f2d3_Rectangle-144506.png"
     ],
-    "type": "website"
+    "url": "/blog-posts/reelly-ai-receives-prestigious-property-finder-award",
+    "siteName": "Reelly",
+    "publishedTime": "2026-02-26",
+    "type": "article"
   },
   "twitter": {
     "card": "summary_large_image",

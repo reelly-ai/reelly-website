@@ -19,9 +19,9 @@ export default function S01BlogSektion() {
                 Updated
               </div>
             </div>
-            <div className="blog-text-1">
+            <h1 className="blog-text-1">
               Reelly 6.1: New Off-Plan Filters and Smarter Sales Offers for Dubai Agents
-            </div>
+            </h1>
             <div className="w-richtext">
               <p>
                 Reelly 6.1 helps you find the right off-plan project for a client in fewer steps. You can now filter by furnishing, branded residences and down payment, and send Sales Offers in seven more currencies.

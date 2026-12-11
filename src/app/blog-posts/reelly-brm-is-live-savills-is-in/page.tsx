@@ -10,12 +10,17 @@ import S03WEmbed from "./_sections/S03WEmbed";
 export const metadata: Metadata = {
   "alternates": { "canonical": "/blog-posts/reelly-brm-is-live-savills-is-in" },
   "title": "Reelly Launches BRM: A New Tool for Developers",
+  "description": "Reelly officially launches Reelly BRM, a product built for developers: it helps them identify the agents who generate most of their sales.",
   "openGraph": {
     "title": "Reelly Launches BRM: A New Tool for Developers",
+    "description": "Reelly officially launches Reelly BRM, a product built for developers: it helps them identify the agents who generate most of their sales.",
     "images": [
       "/cdn/62a47d8c21acef8236283091/6a630961b04755cb676f9cfa_image-229.jpg"
     ],
-    "type": "website"
+    "url": "/blog-posts/reelly-brm-is-live-savills-is-in",
+    "siteName": "Reelly",
+    "publishedTime": "2026-08-03",
+    "type": "article"
   },
   "twitter": {
     "card": "summary_large_image",

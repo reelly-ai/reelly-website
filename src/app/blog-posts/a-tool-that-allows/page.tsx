@@ -13,10 +13,14 @@ export const metadata: Metadata = {
   "description": "A tool that allows every user to create their own AI Agent that can think and act.",
   "openGraph": {
     "title": "We are launching a new technology to the market",
+    "description": "A tool that allows every user to create their own AI Agent that can think and act.",
     "images": [
       "/cdn/62a47d8c21acef8236283091/69ce601144eb47268950c139_3.0-Banner-News.png"
     ],
-    "type": "website"
+    "url": "/blog-posts/a-tool-that-allows",
+    "siteName": "Reelly",
+    "publishedTime": "2026-04-13",
+    "type": "article"
   },
   "twitter": {
     "card": "summary_large_image",

@@ -4,9 +4,9 @@ export default function S02AgentsSection() {
       <div className="w-layout-blockcontainer agents-containers w-container">
         <div className="agents-blog-block">
           <div className="agents-blog-slider-butoon-txt">
-            <h1 className="agents-hero-h2 left _28 _9">
+            <h2 className="agents-hero-h2 left _28 _9">
               Our articles for startups &amp; peoples
-            </h1>
+            </h2>
           </div>
           <div id="blog-slider" data-w-id="952b8d2b-0222-4c93-0796-97906616408d" style={{ opacity: "0" }} className="collection-list-wrapper-6 w-dyn-list">
             <div role="list" className="collection-list-10 w-dyn-items">

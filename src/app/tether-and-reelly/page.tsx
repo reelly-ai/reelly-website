@@ -9,14 +9,17 @@ import Footer from "@/components/webflow/Footer";
 
 export const metadata: Metadata = {
   "alternates": { "canonical": "/tether-and-reelly" },
-  "title": "tether and reelly",
+  "title": "Reelly and Tether: Stablecoins in Real Estate",
+  "description": "Reelly and Tether have joined forces to educate real estate agents on the benefits of stablecoins in real estate.",
   "openGraph": {
-    "title": "tether and reelly",
+    "title": "Reelly and Tether: Stablecoins in Real Estate",
+    "description": "Reelly and Tether have joined forces to educate real estate agents on the benefits of stablecoins in real estate.",
     "type": "website"
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "tether and reelly"
+    "title": "Reelly and Tether: Stablecoins in Real Estate",
+    "description": "Reelly and Tether have joined forces to educate real estate agents on the benefits of stablecoins in real estate."
   }
 };
 

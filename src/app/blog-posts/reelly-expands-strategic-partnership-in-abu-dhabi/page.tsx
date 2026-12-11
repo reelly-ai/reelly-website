@@ -13,10 +13,14 @@ export const metadata: Metadata = {
   "description": "Reelly is expanding in Abu Dhabi, strengthening ties with Ohana Development as part of its strategy to build direct partnerships with leading UAE developers.",
   "openGraph": {
     "title": "Reelly Expands Strategic Partnership in Abu Dhabi",
+    "description": "Reelly is expanding in Abu Dhabi, strengthening ties with Ohana Development as part of its strategy to build direct partnerships with leading UAE developers.",
     "images": [
       "/cdn/62a47d8c21acef8236283091/699fb70ae7ca50b27cef2a7a_Rectangle-144504.png"
     ],
-    "type": "website"
+    "url": "/blog-posts/reelly-expands-strategic-partnership-in-abu-dhabi",
+    "siteName": "Reelly",
+    "publishedTime": "2026-02-26",
+    "type": "article"
   },
   "twitter": {
     "card": "summary_large_image",

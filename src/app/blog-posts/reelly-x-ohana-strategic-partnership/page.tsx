@@ -10,13 +10,17 @@ import S03WEmbed from "./_sections/S03WEmbed";
 export const metadata: Metadata = {
   "alternates": { "canonical": "/blog-posts/reelly-x-ohana-strategic-partnership" },
   "title": "Reelly × Ohana: Strategic Partnership",
-  "description": "This collaboration is about building a structured and scalable sales infrastructure for all shareholders.‍",
+  "description": "This collaboration is about building a structured and scalable sales infrastructure for all shareholders.",
   "openGraph": {
     "title": "Reelly × Ohana: Strategic Partnership",
+    "description": "This collaboration is about building a structured and scalable sales infrastructure for all shareholders.",
     "images": [
       "https://cdn.prod.website-files.com/62a47d8c21acef8236283091/69c3e25bc2606c7911c423c8_Frame%201618868872%20(2).png"
     ],
-    "type": "website"
+    "url": "/blog-posts/reelly-x-ohana-strategic-partnership",
+    "siteName": "Reelly",
+    "publishedTime": "2026-03-25",
+    "type": "article"
   },
   "twitter": {
     "card": "summary_large_image",

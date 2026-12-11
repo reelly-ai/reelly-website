@@ -19,9 +19,9 @@ export default function S01BlogSektion() {
                 Product
               </div>
             </div>
-            <div className="blog-text-1">
+            <h1 className="blog-text-1">
               The Official Reelly Plugin for ChatGPT Is Live: UAE Off-Plan Data
-            </div>
+            </h1>
             <div className="w-richtext">
               <p>
                 Real estate agents in the UAE can now add Reelly to ChatGPT from the ChatGPT plugin directory. Ask about off-plan projects in plain language, compare options and prepare a branded PDF for your client in the same chat.

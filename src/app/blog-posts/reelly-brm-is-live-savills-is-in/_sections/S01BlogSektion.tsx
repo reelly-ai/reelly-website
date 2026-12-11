@@ -19,9 +19,9 @@ export default function S01BlogSektion() {
                 Developers
               </div>
             </div>
-            <div className="blog-text-1">
+            <h1 className="blog-text-1">
               Reelly Launches BRM: A New Tool for Developers
-            </div>
+            </h1>
             <div className="w-richtext">
               <p>
                 Today, we are officially bringing a new product to market: Reelly BRM — a solution built for developers.

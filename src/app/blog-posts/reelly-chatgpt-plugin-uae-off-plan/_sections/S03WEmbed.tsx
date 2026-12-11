@@ -50,15 +50,6 @@ const jsonLd = [
 export default function S03WEmbed() {
   return (
     <div className="w-embed">
-      <meta property="og:title" content="Reelly Plugin for ChatGPT: UAE Off-Plan Search for Agents" />
-      {" "}
-      <meta property="og:description" content="The official Reelly plugin is live in ChatGPT. Search UAE off-plan projects, compare payment plans and create branded client PDFs in one chat." />
-      {" "}
-      <meta property="og:image" content={`/news/${SLUG}/cover.jpg`} />
-      {" "}
-      <meta property="og:url" content={SLUG} />
-      {" "}
-      <meta property="og:type" content="article" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     </div>
   );

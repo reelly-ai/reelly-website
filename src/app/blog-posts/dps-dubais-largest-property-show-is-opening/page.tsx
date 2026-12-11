@@ -13,10 +13,14 @@ export const metadata: Metadata = {
   "description": "The Dubai real estate market has long been waiting for an offline realization of Reelly’s concept — a space where sales offices of multiple developers are located in one place.",
   "openGraph": {
     "title": "DPS: Dubai’s Largest Property Show is Opening",
+    "description": "The Dubai real estate market has long been waiting for an offline realization of Reelly’s concept — a space where sales offices of multiple developers are located in one place.",
     "images": [
       "https://cdn.prod.website-files.com/62a47d8c21acef8236283091/69c3e1c178e23d6f608b7440_Frame%201618868873%20(2).png"
     ],
-    "type": "website"
+    "url": "/blog-posts/dps-dubais-largest-property-show-is-opening",
+    "siteName": "Reelly",
+    "publishedTime": "2026-03-25",
+    "type": "article"
   },
   "twitter": {
     "card": "summary_large_image",
