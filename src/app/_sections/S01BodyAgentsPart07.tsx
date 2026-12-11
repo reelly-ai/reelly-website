@@ -31,6 +31,34 @@ export default function S01BodyAgentsPart07() {
           <div id="blog-slider" data-w-id="d36f9414-c277-5ace-7616-fb4958c9ce17" style={{ opacity: "0" }} className="collection-list-wrapper-6 w-dyn-list">
             <div role="list" className="collection-list-10 w-dyn-items">
               <div role="listitem" className="w-dyn-item">
+                <a href="/blog-posts/reelly-chatgpt-plugin-uae-off-plan" className="agents-blog-card w-inline-block">
+                  <img src="/news/reelly-chatgpt-plugin-uae-off-plan/cover.jpg" loading="lazy" alt="The Official Reelly Plugin for ChatGPT Is Live: UAE Off-Plan Data" className="agents-blog-img" />
+                  <div className="agents-blog-description-block">
+                    <div className="agents-blog-data-blog">
+                      <div>
+                        Dec 11, 2026
+                      </div>
+                    </div>
+                    <h4 className="agents-h4">
+                      The Official Reelly Plugin for ChatGPT Is Live: UAE Off-Plan Data
+                    </h4>
+                    <div className="agents-blog-description w-dyn-bind-empty"></div>
+                    <div className="agents-button-blog">
+                      <div>
+                        Read more
+                      </div>
+                      <div className="code-embed-23 w-embed">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                          {" "}
+                          <path d="M9 18L15 12L9 6" stroke="#3C5DFF" strokeWidth="1.33" strokeLinecap="round" strokeLinejoin="round"></path>
+                          {" "}
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div role="listitem" className="w-dyn-item">
                 <a href="/blog-posts/reelly-6-1-new-off-plan-filters-dubai" className="agents-blog-card w-inline-block">
                   <img src="/news/reelly-6-1-new-off-plan-filters-dubai/cover.jpg" loading="lazy" alt="Reelly 6.1: New Off-Plan Filters and Smarter Sales Offers for Dubai Agents" className="agents-blog-img" />
                   <div className="agents-blog-description-block">
@@ -278,36 +306,6 @@ export default function S01BodyAgentsPart07() {
                     </h4>
                     <div className="agents-blog-description">
                       Reelly has been officially recognized among the Top 10 Market Makers at PropTech Connect in Dubai — a key milestone in the company’s global proptech growth.
-                    </div>
-                    <div className="agents-button-blog">
-                      <div>
-                        Read more
-                      </div>
-                      <div className="code-embed-23 w-embed">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                          {" "}
-                          <path d="M9 18L15 12L9 6" stroke="#3C5DFF" strokeWidth="1.33" strokeLinecap="round" strokeLinejoin="round"></path>
-                          {" "}
-                        </svg>
-                      </div>
-                    </div>
-                  </div>
-                </a>
-              </div>
-              <div role="listitem" className="w-dyn-item">
-                <a href="/blog-posts/founder-of-the-year---middle-east-finalists-announced" className="agents-blog-card w-inline-block">
-                  <img src="/cdn/62a47d8c21acef8236283091/699fb5b795bd06dd5bff1c3f_Rectangle-144503.png" loading="lazy" alt="" sizes="(max-width: 767px) 100vw, (max-width: 991px) 95vw, 940px" srcSet="/cdn/62a47d8c21acef8236283091/699fb5b795bd06dd5bff1c3f_Rectangle-144503-p-500.png 500w, /cdn/62a47d8c21acef8236283091/699fb5b795bd06dd5bff1c3f_Rectangle-144503-p-800.png 800w, /cdn/62a47d8c21acef8236283091/699fb5b795bd06dd5bff1c3f_Rectangle-144503-p-1080.png 1080w, /cdn/62a47d8c21acef8236283091/699fb5b795bd06dd5bff1c3f_Rectangle-144503.png 1524w" className="agents-blog-img" />
-                  <div className="agents-blog-description-block">
-                    <div className="agents-blog-data-blog">
-                      <div>
-                        Feb 26, 2026
-                      </div>
-                    </div>
-                    <h4 className="agents-h4">
-                      Founder of the Year – Middle East Finalists Announced
-                    </h4>
-                    <div className="agents-blog-description">
-                      Middle East nominations are closed — Regional Finalists for Founder of the Year are announced, kicking off the next phase toward the global stage‍
                     </div>
                     <div className="agents-button-blog">
                       <div>
