@@ -46,14 +46,14 @@ export default function S01BlogSection() {
             <div className="w-dyn-list">
               <div role="list" className="w-dyn-items">
                 <div role="listitem" className="w-dyn-item">
-                  <a href="/blog-posts/reelly-chatgpt-plugin-uae-off-plan" className="blog-news-card w-inline-block">
-                    <img src="/news/reelly-chatgpt-plugin-uae-off-plan/cover.jpg" loading="lazy" alt="The Official Reelly Plugin for ChatGPT Is Live: UAE Off-Plan Data" className="blog-news-img" />
+                  <a href="/blog-posts/reelly-ambassador-program-invite-agents" className="blog-news-card w-inline-block">
+                    <img src="/news/reelly-ambassador-program-invite-agents/cover.jpg" loading="lazy" alt="Reelly Ambassador Program: Invite Agents, Earn a Free Year" className="blog-news-img" />
                     <div className="blog-news-card-info-block">
                       <div className="blog-articles-category">
                         Product
                       </div>
                       <h2 className="blog-h2-block">
-                        The Official Reelly Plugin for ChatGPT Is Live: UAE Off-Plan Data
+                        Reelly Ambassador Program: Invite Agents, Earn a Free Year
                       </h2>
                       <div className="w-dyn-bind-empty"></div>
                     </div>
@@ -63,6 +63,19 @@ export default function S01BlogSection() {
             </div>
             <div className="collection-list-wrapper-8 w-dyn-list">
               <div role="list" className="w-dyn-items">
+                <div role="listitem" className="w-dyn-item">
+                  <a href="/blog-posts/reelly-ambassador-program-invite-agents" className="blog-articles-block _1 w-inline-block">
+                    <img src="/news/reelly-ambassador-program-invite-agents/cover.jpg" loading="lazy" alt="Reelly Ambassador Program: Invite Agents, Earn a Free Year" className="blog-articles-img" />
+                    <div>
+                      <div className="blog-articles-category">
+                        Product
+                      </div>
+                      <p className="blog-articles-paragraph">
+                        Reelly Ambassador Program: Invite Agents, Earn a Free Year
+                      </p>
+                    </div>
+                  </a>
+                </div>
                 <div role="listitem" className="w-dyn-item">
                   <a href="/blog-posts/reelly-chatgpt-plugin-uae-off-plan" className="blog-articles-block _1 w-inline-block">
                     <img src="/news/reelly-chatgpt-plugin-uae-off-plan/cover.jpg" loading="lazy" alt="The Official Reelly Plugin for ChatGPT Is Live: UAE Off-Plan Data" className="blog-articles-img" />
@@ -180,19 +193,6 @@ export default function S01BlogSection() {
                     </div>
                   </a>
                 </div>
-                <div role="listitem" className="w-dyn-item">
-                  <a href="/blog-posts/reelly-in-top-10-at-proptech-connect" className="blog-articles-block _1 w-inline-block">
-                    <img src="/cdn/62a47d8c21acef8236283091/699fb7a9db8a2b2d5f399f6e_Rectangle-144505.png" loading="lazy" alt="" sizes="(max-width: 767px) 100vw, (max-width: 991px) 95vw, 940px" srcSet="/cdn/62a47d8c21acef8236283091/699fb7a9db8a2b2d5f399f6e_Rectangle-144505-p-500.png 500w, /cdn/62a47d8c21acef8236283091/699fb7a9db8a2b2d5f399f6e_Rectangle-144505-p-800.png 800w, /cdn/62a47d8c21acef8236283091/699fb7a9db8a2b2d5f399f6e_Rectangle-144505.png 1524w" className="blog-articles-img" />
-                    <div>
-                      <div className="blog-articles-category">
-                        Awards
-                      </div>
-                      <p className="blog-articles-paragraph">
-                        Reelly in Top 10 at PropTech Connect
-                      </p>
-                    </div>
-                  </a>
-                </div>
               </div>
             </div>
           </div>
@@ -203,6 +203,16 @@ export default function S01BlogSection() {
             <div className="blog-list-articles-block">
               <div className="w-dyn-list">
                 <div role="list" className="w-dyn-items">
+                  <div role="listitem" className="w-dyn-item">
+                    <a href="/blog-posts/reelly-ambassador-program-invite-agents" className="blog-articles-block w-inline-block">
+                      <div className="blog-articles-category">
+                        Product
+                      </div>
+                      <p className="blog-articles-paragraph">
+                        Reelly Ambassador Program: Invite Agents, Earn a Free Year
+                      </p>
+                    </a>
+                  </div>
                   <div role="listitem" className="w-dyn-item">
                     <a href="/blog-posts/reelly-chatgpt-plugin-uae-off-plan" className="blog-articles-block w-inline-block">
                       <div className="blog-articles-category">
@@ -290,16 +300,6 @@ export default function S01BlogSection() {
                       </div>
                       <p className="blog-articles-paragraph">
                         Reelly 2.5 Smarter, Faster, More Connected
-                      </p>
-                    </a>
-                  </div>
-                  <div role="listitem" className="w-dyn-item">
-                    <a href="/blog-posts/reelly-in-top-10-at-proptech-connect" className="blog-articles-block w-inline-block">
-                      <div className="blog-articles-category">
-                        Awards
-                      </div>
-                      <p className="blog-articles-paragraph">
-                        Reelly in Top 10 at PropTech Connect
                       </p>
                     </a>
                   </div>

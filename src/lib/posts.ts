@@ -13,6 +13,13 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "reelly-ambassador-program-invite-agents",
+    title: "Reelly Ambassador Program: Invite Agents, Earn a Free Year",
+    description: "Invite agents to Reelly in Claude or ChatGPT. Get +100 requests when they start, +500 when they pay, and a free year of Start after 10 paid colleagues.",
+    date: "2026-12-23",
+    image: "/news/reelly-ambassador-program-invite-agents/cover.jpg",
+  },
+  {
     slug: "reelly-chatgpt-plugin-uae-off-plan",
     title: "The Official Reelly Plugin for ChatGPT Is Live: UAE Off-Plan Data",
     description: "The official Reelly plugin is live in ChatGPT. Search UAE off-plan projects, compare payment plans and create branded client PDFs in one chat.",
