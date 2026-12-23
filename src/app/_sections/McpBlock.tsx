@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import "./McpBlock.css";
-import McpInstallModal, { BrandMark, MCP_SERVER_URL, type McpClient } from "./McpInstallModal";
+import McpInstallModal, { BrandMark, CHATGPT_PLUGIN_URL, MCP_SERVER_URL, type McpClient } from "./McpInstallModal";
 
 const s = {
   accent: "rmcp-accent",
@@ -54,7 +54,8 @@ const s = {
 // from catalogue_stats (same source as GET /api/mcp/home), which today needs a signed-in session.
 // If the stats request fails, hide the catalogue cards instead of showing zeros.
 const MCP_URL = MCP_SERVER_URL;
-// Install buttons open the "Connect Reelly AI" dialog with the setup prompt (McpInstallModal.tsx).
+// "Install in Claude" opens the "Connect Reelly AI" dialog with the setup prompt (McpInstallModal.tsx);
+// "Install in ChatGPT" opens the official Reelly plugin in ChatGPT.
 const API_PAGE = "/api-extended";
 
 const catalogue = [
@@ -122,10 +123,10 @@ export default function McpBlock() {
                 <BrandMark which="claude" />
                 Install in Claude
               </button>
-              <button type="button" onClick={() => setInstall("chatgpt")} className={`${s.btn} ${s.btnLight}`} aria-haspopup="dialog">
+              <a href={CHATGPT_PLUGIN_URL} target="_blank" rel="noopener" className={`${s.btn} ${s.btnLight}`}>
                 <BrandMark which="chatgpt" />
                 Install in ChatGPT
-              </button>
+              </a>
             </div>
             <div>
               <div className={s.smallLabel} id="mcp-manual">OR ADD IT MANUALLY IN ANY MCP CLIENT</div>
