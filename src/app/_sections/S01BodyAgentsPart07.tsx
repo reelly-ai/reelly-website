@@ -36,7 +36,7 @@ export default function S01BodyAgentsPart07() {
                   <div className="agents-blog-description-block">
                     <div className="agents-blog-data-blog">
                       <div>
-                        Dec 11, 2026
+                        Dec 23, 2026
                       </div>
                     </div>
                     <h4 className="agents-h4">
