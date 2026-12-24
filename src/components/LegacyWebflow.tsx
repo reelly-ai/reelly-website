@@ -77,6 +77,16 @@ export default function LegacyWebflow({ wfPage, bodyClass, styles = [], scripts 
     patchReadyEvents();
     (async () => {
       for (const s of scripts) await load(s);
+      // Webflow interactions start "page load" animations (PAGE_START / PAGE_FINISH) and
+      // check "scroll into view" triggers on document `readystatechange` or `IX2_PAGE_UPDATE`.
+      // The runtime is loaded after React mounts, usually when readyState is already
+      // "complete", so readystatechange never comes and the first screen stays at opacity 0.
+      // Send IX2_PAGE_UPDATE once the runtime has initialised (again a bit later, as its
+      // listeners are throttled and Webflow.ready may defer init).
+      const kick = () => document.dispatchEvent(new Event("IX2_PAGE_UPDATE"));
+      setTimeout(kick, 0);
+      setTimeout(kick, 400);
+      setTimeout(kick, 1500);
     })();
   }, [wfPage, bodyClass, scripts]);
 
