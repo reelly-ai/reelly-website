@@ -3,15 +3,18 @@
 import { useEffect, useRef, useState } from "react";
 
 // "Connect Reelly AI to Claude or ChatGPT" dialog (design: PRD-296 mcpSetup modal, settings variant).
-// Reelly is not in the Claude / ChatGPT directories: it is added as a custom connector by URL,
-// so the dialog gives a ready setup prompt that walks the assistant through it.
+// Opened by "Install in Claude" ("Install in ChatGPT" links to the official plugin instead).
+// In Claude, Reelly is added as a custom connector by URL, so the dialog gives a ready setup
+// prompt that walks the assistant through it.
 
 export type McpClient = "claude" | "chatgpt";
 
 export const MCP_SERVER_URL = "https://mcp.reelly.ai/mcp/";
+// Official Reelly plugin in the ChatGPT plugin directory: "Install in ChatGPT" opens it directly.
+export const CHATGPT_PLUGIN_URL = "https://chatgpt.com/plugins/plugin_asdk_app_6aee84ecbb548191ac4c4421e4e57856";
 const OPEN_URL: Record<McpClient, string> = {
   claude: "https://claude.ai/new",
-  chatgpt: "https://chatgpt.com/",
+  chatgpt: CHATGPT_PLUGIN_URL,
 };
 
 export const SETUP_PROMPT = `Help me connect Reelly AI to the assistant I'm using: Claude or ChatGPT. Reelly AI is an MCP server that lets the assistant search Dubai off-plan projects, see their units and prices, and generate PDF presentations. It is added as a custom connector with this server URL, so don't look for it in the Claude or ChatGPT directories:
