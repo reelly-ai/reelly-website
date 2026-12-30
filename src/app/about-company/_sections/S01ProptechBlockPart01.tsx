@@ -21,7 +21,7 @@ export default function S01ProptechBlockPart01() {
                     <br />
                     {"It has more than "}
                     <strong>
-                      78,000 registered users
+                      81,000 registered users
                     </strong>
                     {", most of them agents, and "}
                     <strong>
