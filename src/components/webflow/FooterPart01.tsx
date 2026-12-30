@@ -68,7 +68,7 @@ export default function FooterPart01() {
           <a href="https://www.youtube.com/@ReellyAI" className="social_text">
             Youtube
           </a>
-          <a href="https://www.linkedin.com/company/reelly-io/" className="social_text">
+          <a href="https://www.linkedin.com/company/reelly-ai/" className="social_text">
             LinkedIn
           </a>
           <a href="https://www.facebook.com/reelly.io" className="social_text hide">

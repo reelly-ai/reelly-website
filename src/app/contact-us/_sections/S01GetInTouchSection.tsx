@@ -62,7 +62,7 @@ export default function S01GetInTouchSection() {
                   <a href="https://t.me/reellydxb" className="social-media-link w-inline-block">
                     <img src="/cdn/6297c98631a984c162542adb/66db67b84016090d4bf2fb3d__Telegram.svg" loading="lazy" alt="" className="image-120" />
                   </a>
-                  <a href="https://www.linkedin.com/company/reelly-io/" className="social-media-link w-inline-block">
+                  <a href="https://www.linkedin.com/company/reelly-ai/" className="social-media-link w-inline-block">
                     <img src="/cdn/6297c98631a984c162542adb/66db67b81e9b05c84ae03e21_Vector.svg" loading="lazy" alt="" className="image-120" />
                   </a>
                 </div>
