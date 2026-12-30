@@ -16,26 +16,21 @@ export default function S01ProptechBlockPart01() {
                 </div>
                 <div className="messag-txt-block right">
                   <div>
-                    Reelly is a professional B2B platform that connects real estate agents and developers into a unified sales operating system.
+                    Reelly is a professional B2B platform that connects real estate agents and developers in one sales operating system.
                     <br />
-                    ‍
                     <br />
-                    {"After more than three years of development in Dubai, the platform has onboarded over "}
+                    {"It has more than "}
                     <strong>
-                      55,000 real estate agents
+                      78,000 registered users
                     </strong>
-                    {" (directly and through brokerage firms) "}
+                    {", most of them agents, and "}
                     <strong>
-                      426 developers
+                      2,200+ projects
                     </strong>
-                    {" listing "}
-                    <strong>
-                      1,920 projects
-                    </strong>
-                    {" across Dubai, Abu Dhabi, and Ras Al Khaimah."}
+                    {" from hundreds of developers across all seven emirates of the UAE."}
                     <br />
                     <br />
-                    Reelly serves as a single entry point where agents can access real-time, presentation-ready data on all available and upcoming developer projects, while developers activate a scalable and performance-driven agent sales channel.
+                    Agents find projects, check units and prices, and prepare offers for clients in one place. Developers present their projects and see how agents respond.
                   </div>
                 </div>
               </div>
@@ -47,17 +42,25 @@ export default function S01ProptechBlockPart01() {
                 </div>
                 <div className="messag-txt-block right">
                   <div>
-                    {"Reelly operates on a "}
+                    {"Agents use the Reelly platform "}
                     <strong>
-                      performance-based compensation model
+                      for free
                     </strong>
-                    .
+                    . Developers can list their projects for free too.
                     <br />
-                    {"Developers pay from "}
+                    <br />
+                    {"Developers pay for "}
                     <strong>
-                      0.5% of the actual transaction volume
+                      project promotion
                     </strong>
-                    {" generated through the platform, only after a successful sale.In addition, agents can access advanced professional tools through paid subscriptions, while top-performing agents participate in additional monetization programs."}
+                    {" and for "}
+                    <strong>
+                      Reelly BRM
+                    </strong>
+                    {", a broker relationship management system that shows how agents respond to their projects."}
+                    <br />
+                    <br />
+                    API access to our data and extended plans for Claude and ChatGPT are separate paid products.
                   </div>
                 </div>
               </div>
@@ -69,13 +72,13 @@ export default function S01ProptechBlockPart01() {
                 </div>
                 <div className="messag-txt-block right">
                   <div>
-                    Reelly serves as a centralized and constantly updated database of all market developers and their projects.
+                    Reelly keeps projects, units, prices and payment plans in one place and updates the data daily.
                     <br />
                     <br />
-                    For brokers and brokerage firms, it replaces fragmented data sources with a single professional workspace, enabling agents to quickly create high-quality, branded presentations and confidently recommend suitable projects to their clients.
+                    Agents and brokerage firms no longer collect this from separate sources. They find a suitable project, check the details and prepare a branded presentation for the client.
                     <br />
                     <br />
-                    This standardization improves internal efficiency, onboarding speed, and overall deal quality across brokerage teams.
+                    The whole team works with the same data, and new agents get started faster.
                   </div>
                 </div>
               </div>
@@ -87,18 +90,14 @@ export default function S01ProptechBlockPart01() {
                 </div>
                 <div className="messag-txt-block right">
                   <div>
-                    Reelly increases agent efficiency by integrating real-time project data, direct developer access, and AI automation into one platform.
-                    <br />
-                    {" "}
-                    <br />
-                    Agents work significantly faster by eliminating manual research, document preparation, and presentation design.
+                    Agents spend less time on manual research and on preparing documents. They choose a project, pick units and build a branded offer in the same place.
                     <br />
                     <br />
-                    {"With AI-powered presentation generation and structured project information, agents can focus on client relationships and deal execution — working up to "}
+                    {"Reelly also works inside "}
                     <strong>
-                      ten times faster
+                      Claude and ChatGPT
                     </strong>
-                    {" from the first inquiry to booking and payment."}
+                    {": an agent asks a question in the chat and gets projects, prices and payment plans from the Reelly database."}
                   </div>
                 </div>
               </div>
@@ -122,7 +121,7 @@ export default function S01ProptechBlockPart01() {
                       Vitalii Ryzhak
                     </h4>
                     <div className="txt-text">
-                      Сo-founder &amp; CEO
+                      Co-founder &amp; CEO
                     </div>
                   </div>
                 </div>
@@ -154,7 +153,7 @@ export default function S01ProptechBlockPart01() {
                       Vitalii Shevchuk
                     </h4>
                     <div className="txt-text">
-                      Сo-founder &amp; CTO
+                      Co-founder &amp; CPO
                     </div>
                   </div>
                 </div>
@@ -198,20 +197,15 @@ export default function S01ProptechBlockPart01() {
                     </strong>
                     .
                     <br />
-                    {" "}
                     <br />
-                    {"In 2024, Dubai real estate transactions exceeded "}
+                    {"In 2025, Dubai recorded "}
                     <strong>
-                      $80 billion
+                      AED 682.5 billion
                     </strong>
-                    {", with developers spending approximately "}
-                    <strong>
-                      $8 billion
-                    </strong>
-                    {" on marketing, agent activation, and sales infrastructure."}
+                    {" in property sales, off-plan and ready, across 214,912 deals, according to Dubai Land Department data."}
                     <br />
                     <br />
-                    This performance-driven marketing segment is Reelly’s core addressable market.
+                    Developers in this market compete for the attention of agents, and that is where Reelly works.
                   </div>
                 </div>
               </div>
@@ -225,30 +219,17 @@ export default function S01ProptechBlockPart01() {
                 </div>
                 <div className="messag-txt-block right gray14">
                   <div>
-                    {"Our primary clients are "}
+                    {"Our main clients are "}
                     <strong>
                       real estate developers
                     </strong>
-                    .
-                    <br />
-                    {" "}
-                    <br />
-                    {"In the UAE, "}
-                    <strong>
-                      over 95% of new property sales are driven by agents
-                    </strong>
-                    , making agent activation essential.
+                    {" and their sales teams."}
                     <br />
                     <br />
-                    {"Reelly connects developers to "}
-                    <strong>
-                      55,000 onboarded agents
-                    </strong>
-                    {", with "}
-                    <strong>
-                      27,000+ active users
-                    </strong>
-                    , through a single platform that replaces fragmented communication and manual coordination.
+                    Developers sell new projects through agents, so they need to know which agents are interested and who to call first.
+                    <br />
+                    <br />
+                    Reelly shows them who opened a project, which offers agents prepared for clients, and the track record of agents in deals registered with the Dubai Land Department.
                   </div>
                 </div>
               </div>
@@ -270,14 +251,14 @@ export default function S01ProptechBlockPart01() {
                     Developers struggle with agent coordination, launches, and performance visibility. Agents lose time searching for updates and creating presentations manually.
                     <br />
                     <br />
-                    Reelly unifies both sides:
+                    Reelly brings both sides together:
                     <br />
                     <br />
-                    - Developers manage launches and agents in one system
+                    - Developers promote projects and see how agents respond in one system
                     <br />
-                    - Agents access real-time data from hundreds of developers
+                    - Agents work with up-to-date data from hundreds of developers
                     <br />
-                    - AI generates branded buyer presentations in seconds, saving dozens of hours monthly and accelerating deal
+                    - Agents build branded client offers without a designer
                   </div>
                 </div>
               </div>
@@ -709,17 +690,6 @@ export default function S01ProptechBlockPart01() {
                 Discover how Reelly AI is reshaping real estate tech — directly from the people building it.
                 <br />
                 Whether you're curious, considering investment, or ready to collaborate — let’s talk.
-                <br />
-                <strong>
-                  <br />
-                  - Limited slots available — secure yours now.
-                </strong>
-                {" "}
-                <br />
-                {"- "}
-                <strong>
-                  Connect with founders
-                </strong>
               </div>
             </div>
             <div id="w-node-_3d5699a7-3185-d3b6-474b-7c3af091fb92-ea2d2b4b" className="card-meeting-block">
@@ -734,9 +704,6 @@ export default function S01ProptechBlockPart01() {
                   <h2 className="h2-meeting">
                     Investors Community Meeting
                   </h2>
-                  <div>
-                    Investors Community Meeting
-                  </div>
                 </div>
                 <div className="avatars-block">
                   <img loading="lazy" src="/cdn/6297c98631a984c162542adb/676e6d8b8d148873fc27e71d_Ellipse-430.webp" alt="" className="avatar-meeting" />
@@ -750,7 +717,7 @@ export default function S01ProptechBlockPart01() {
                   </div>
                 </div>
                 <a href="https://wa.me/971585930745" className="button-green-2 w-button">
-                  Get your invite now
+                  Message the founders
                 </a>
               </div>
             </div>
