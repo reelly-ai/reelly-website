@@ -26,8 +26,8 @@ const agentSteps = [
 
 const developerSteps = [
   { title: "Your project", text: "Listed on Reelly" },
-  { title: "Agents", text: "Open it and prepare offers" },
-  { title: "Their response", text: "Shown to you in Reelly BRM" },
+  { title: "Agents", text: "Can open it and prepare offers" },
+  { title: "Reelly BRM", text: "Shows how agents respond" },
 ];
 
 const Path = ({ steps, look }: { steps: { title: string; text: string }[]; look: string }) => (
@@ -143,8 +143,8 @@ export default function About() {
           <div>
             <h2 id="chat-title">Reelly also works in Claude and ChatGPT</h2>
             <p className="rab-lead">
-              Many people now start their work in an AI assistant. So we connected Reelly to Claude and ChatGPT. Agents
-              can ask about UAE off-plan projects in plain words and get answers from the Reelly database.
+              We connected Reelly to Claude and ChatGPT. Agents can ask about UAE off-plan projects in plain words and
+              get answers from the Reelly database.
             </p>
             <p className="rab-lead">You can start for free. Extended plans are paid.</p>
             <a href="/blog-posts/reelly-mcp-server-dubai-off-plan-claude-chatgpt" className="rab-link">
@@ -180,8 +180,8 @@ export default function About() {
             ))}
           </dl>
           <p className="rab-note">
-            Users, projects and developers: December 2026. Developers include all countries on Reelly. Companies:
-            November 2026.
+            Source: Reelly platform data. Users, projects and developers: December 2026. Developers include all
+            countries on Reelly. Companies: November 2026.
           </p>
         </div>
       </section>
@@ -193,34 +193,19 @@ export default function About() {
             <p className="rab-lead">
               Reelly is led by its founders. They are responsible for the company and the product.
             </p>
-            <ul className="rab-founders">
-              {founders.map((f) => (
-                <li key={f.name}>
-                  <img src={CDN + f.photo} width={781} height={780} loading="lazy" alt={f.name} />
-                  <strong>{f.name}</strong>
-                  <span>{f.role}</span>
-                </li>
-              ))}
-            </ul>
             <a href="/careers" className="rab-link">
               Work with us
             </a>
           </div>
-          <figure className="rab-photo">
-            <img
-              src="/cdn/62a47d8c21acef8236283091/6a630961b04755cb676f9cfa_image-229.jpg"
-              width={992}
-              height={580}
-              loading="lazy"
-              alt="Group photo in front of the Savills sign"
-            />
-            <figcaption>
-              From our news, August 2026.{" "}
-              <a href="/blog-posts/reelly-brm-is-live-savills-is-in" className="rab-link">
-                Reelly BRM is live, Savills is in
-              </a>
-            </figcaption>
-          </figure>
+          <ul className="rab-founders">
+            {founders.map((f) => (
+              <li key={f.name}>
+                <img src={CDN + f.photo} width={781} height={780} loading="lazy" alt="" />
+                <strong>{f.name}</strong>
+                <span>{f.role}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

@@ -78,12 +78,11 @@
 
 /* 6. Founders */
 .rab .rab-people { display: grid; grid-template-columns: 1fr 1fr; gap: 48px 96px; align-items: center; }
-.rab .rab-founders { display: flex; flex-wrap: wrap; gap: 32px 40px; margin: 40px 0 32px; }
-.rab .rab-founders li { flex: 0 1 180px; }
-.rab .rab-founders img { width: 160px; margin-bottom: 16px; }
+.rab .rab-founders { display: flex; flex-wrap: wrap; gap: 32px 48px; }
+.rab .rab-founders li { flex: 0 1 240px; }
+.rab .rab-people .rab-link { display: inline-block; margin-top: 24px; }
+.rab .rab-founders img { width: 220px; margin-bottom: 20px; }
 .rab .rab-founders strong { display: block; font-size: 20px; line-height: 1.3; font-weight: 600; color: var(--ink); }
-.rab .rab-photo img { width: 100%; border-radius: 16px; }
-.rab .rab-photo figcaption { font-size: 14px; line-height: 1.45; font-weight: 500; color: var(--muted); margin-top: 12px; }
 
 /* 7. Contact */
 .rab .rab-contact { display: grid; grid-template-columns: 1fr 1fr; gap: 48px 96px; }
@@ -104,11 +103,15 @@
   .rab h2 { font-size: 30px; line-height: 1.15; }
   .rab .rab-two { grid-template-columns: 1fr; margin-top: 32px; }
   .rab .rab-card-text { padding: 24px 24px 0; }
-  .rab .rab-path { padding: 24px; }
+  .rab h3 { font-size: 24px; }
+  .rab .rab-path { height: auto; margin-top: 24px; padding: 24px; }
+  .rab .rab-path ol { gap: 16px; }
+  .rab .rab-path li { padding: 10px 16px; }
+  .rab .rab-path li:not(:last-child)::after { height: 16px; }
   .rab .rab-market dd { font-size: 40px; }
   .rab .rab-numbers dd { font-size: 36px; }
   .rab .rab-ask { padding: 24px; }
-  .rab .rab-ask blockquote { font-size: 22px; margin-bottom: 32px; }
+  .rab .rab-ask blockquote { font-size: 20px; margin-bottom: 32px; }
   .rab .rab-founders { gap: 24px; }
   .rab .rab-founders li { flex: 1 1 130px; }
   .rab .rab-founders img { width: 128px; }
