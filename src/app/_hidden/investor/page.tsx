@@ -39,10 +39,6 @@ const page: LegacyPage = {
       "inline": true
     },
     {
-      "src": "/legacy/js/inline-2218413ac1.js",
-      "inline": true
-    },
-    {
       "src": "/legacy/js/inline-1d5f1d33e9.js",
       "inline": true
     },
