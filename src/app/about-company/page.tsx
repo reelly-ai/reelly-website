@@ -1,22 +1,22 @@
 import type { Metadata } from "next";
 import LegacyWebflow, { type LegacyPage } from "@/components/LegacyWebflow";
-import Navbar2 from "@/components/webflow/Navbar2";
-import S01ProptechBlock from "./_sections/S01ProptechBlock";
+import Navbar from "@/components/webflow/Navbar";
+import About from "./_sections/About";
 import Footer from "@/components/webflow/Footer";
 
 export const metadata: Metadata = {
   "alternates": { "canonical": "/about-company" },
-  "title": "About Reelly: B2B Off-Plan Platform in the UAE",
-  "description": "Reelly is a professional B2B platform that connects real estate agents and developers into a unified sales operating system.",
+  "title": "About Reelly | Property technology company in Dubai",
+  "description": "Reelly connects UAE developers and real estate agents. Learn who we are, what we do, who runs the company and how to contact us.",
   "openGraph": {
-    "title": "About Reelly: B2B Off-Plan Platform in the UAE",
-    "description": "Reelly is a professional B2B platform that connects real estate agents and developers into a unified sales operating system.",
+    "title": "About Reelly | Property technology company in Dubai",
+    "description": "Reelly connects UAE developers and real estate agents. Learn who we are, what we do, who runs the company and how to contact us.",
     "type": "website"
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "About Reelly: B2B Off-Plan Platform in the UAE",
-    "description": "Reelly is a professional B2B platform that connects real estate agents and developers into a unified sales operating system."
+    "title": "About Reelly | Property technology company in Dubai",
+    "description": "Reelly connects UAE developers and real estate agents. Learn who we are, what we do, who runs the company and how to contact us."
   }
 };
 
@@ -96,8 +96,8 @@ const page: LegacyPage = {
 export default function Page() {
   return (
     <div className={page.bodyClass}>
-      <Navbar2 />
-      <S01ProptechBlock />
+      <Navbar />
+      <About />
       <Footer />
       <LegacyWebflow {...page} />
     </div>
