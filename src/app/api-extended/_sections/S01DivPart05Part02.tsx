@@ -91,7 +91,7 @@ export default function S01DivPart05Part02() {
               </svg>
             </div>
           </a>
-          <a href="https://www.linkedin.com/company/reelly-io/" className="footer-social-link w-inline-block">
+          <a href="https://www.linkedin.com/company/reelly-ai/" className="footer-social-link w-inline-block">
             <div className="w-embed">
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
                 {" "}
