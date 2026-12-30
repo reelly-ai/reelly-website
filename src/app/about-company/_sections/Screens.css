@@ -40,9 +40,8 @@
 .rab .rsc-card-text dl > div { display: flex; justify-content: space-between; gap: 8px; }
 
 /* Project profile */
-.rab .rsc-gallery { display: grid; grid-template-columns: 2.2fr 1fr; grid-template-rows: 116px 116px; gap: 4px; }
+.rab .rsc-gallery { display: grid; grid-template-columns: 1.7fr 1fr; grid-template-rows: 236px; gap: 4px; }
 .rab .rsc-gallery img { height: 100%; }
-.rab .rsc-gallery img:first-child { grid-row: span 2; }
 .rab .rsc-body { padding: 24px; }
 .rab .rsc-body .rsc-title { display: block; font-size: 24px; line-height: 1.25; font-weight: 700; letter-spacing: -.01em; }
 .rab .rsc-facts { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 12px 16px; margin: 16px 0 20px; }
@@ -58,7 +57,7 @@
 .rab .rsc-sheet { border-radius: 12px; }
 .rab .rsc-sheet-back { position: absolute; left: 44px; right: 44px; top: 24px; height: 120px; background: #FFFFFF; border: 1px solid #E4E4E7; padding: 7px 14px; font-size: 12px; color: #63636D; }
 .rab .rsc-cover { position: relative; flex: 1; min-height: 264px; overflow: hidden; color: #FFFFFF; }
-.rab .rsc-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.rab .rsc-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 100% 50%; }
 .rab .rsc-cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg,#09090B99,#09090B00 34%,#09090B00 52%,#09090BCC); }
 .rab .rsc-by, .rab .rsc-cover-title, .rab .rsc-agent { position: absolute; z-index: 1; }
 .rab .rsc-by { left: 16px; top: 14px; font-size: 12px; }
@@ -123,7 +122,7 @@
   .rab .rsc-results { padding: 16px; }
   .rab .rsc-cards { grid-template-columns: 1fr; }
   .rab .rsc-card:nth-child(n+2) { display: none; }
-  .rab .rsc-gallery { grid-template-rows: 80px 80px; }
+  .rab .rsc-gallery { grid-template-rows: 164px; }
   .rab .rsc-body, .rab .rsc-brm, .rab .rsc-profile { padding: 16px; }
   .rab .rsc-facts { grid-template-columns: 1fr 1fr; justify-content: stretch; }
   .rab .rsc-units > div { grid-template-columns: 1fr auto; padding: 10px 12px; gap: 2px 8px; }

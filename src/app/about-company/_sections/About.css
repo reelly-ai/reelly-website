@@ -87,6 +87,8 @@
   .rab .rab-hero { padding: 136px 0 64px; }
   .rab .rab-hero-grid, .rab .rab-why, .rab .rab-chat, .rab .rab-people, .rab .rab-contact { grid-template-columns: 1fr; gap: 40px; }
   .rab .rab-pair { grid-template-columns: 1fr; }
+  /* The caption is above the bright corner here, so the corner moves down behind the cards. */
+  .rab .rab-stage { background: radial-gradient(60% 40% at 100% 100%,#BEF526 0%,#35D0A0 36%,#35D0A000 78%),linear-gradient(135deg,#6208FF,#3C5DFF 70%); }
   .rab .rab-icon { max-width: 300px; justify-self: center; }
   .rab .rab-numbers { grid-template-columns: 1fr 1fr; gap: 40px 24px; }
 }

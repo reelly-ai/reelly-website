@@ -10,7 +10,7 @@ const numbers = [
   { value: "81,000+", label: "registered users, most of them agents" },
   { value: "2,200+", label: "off-plan projects in the UAE" },
   { value: "500+", label: "developers in our database" },
-  { value: "6,500+", label: "real estate companies, counted by company email domain" },
+  { value: "6,500+", label: "real estate companies on Reelly, counted by company email domain" },
 ];
 
 // The row stays centred with two or three people.
@@ -93,7 +93,7 @@ export default function About() {
               <h3>For real estate agents</h3>
               <p>
                 Search off-plan projects in all seven emirates. Compare prices, units and payment plans. Prepare an offer
-                for your client. Reelly is free for agents.
+                for your client. The platform is free for agents.
               </p>
               <a href="https://app.reelly.ai/auth/signup" className="rab-link">
                 Create a free account
@@ -123,7 +123,7 @@ export default function About() {
               </a>
             </div>
             <div className="rab-pair rab-stage">
-              <Feature title="Reelly BRM" text="Visits, offers and contact requests for your project.">
+              <Feature title="Reelly BRM" text="Visits, offers and sales contact clicks for your project.">
                 <BrmScreen />
               </Feature>
               <Feature title="Agent profile" text="What the agent looks for and does.">
@@ -151,7 +151,7 @@ export default function About() {
               We connected Reelly to Claude and ChatGPT. Agents can ask about UAE off-plan projects in plain words and
               get answers from the Reelly database.
             </p>
-            <p className="rab-lead">You can start for free. Extended plans are paid.</p>
+            <p className="rab-lead">You can start for free. Extended plans for Claude and ChatGPT are paid.</p>
             <a href="/blog-posts/reelly-mcp-server-dubai-off-plan-claude-chatgpt" className="rab-link">
               How to connect
             </a>
@@ -227,9 +227,17 @@ export default function About() {
               </dd>
             </div>
             <div>
+              <dt>WhatsApp</dt>
+              <dd>
+                <a href={WHATSAPP} target="_blank" rel="noopener" className="rab-link">
+                  +971 58 593 0745
+                </a>
+              </dd>
+            </div>
+            <div>
               <dt>Recognition</dt>
               <dd>
-                Proptech Company of the Year 2025, <span className="rab-nb">1st Runner-Up</span>{" "}
+                <span className="rab-nb">First Runner-Up,</span> Proptech Company of the Year 2025,{" "}
                 <a href="https://awards.propertyfinder.ae/?p=6251" target="_blank" rel="noopener" className="rab-link">
                   Property Finder Awards
                 </a>

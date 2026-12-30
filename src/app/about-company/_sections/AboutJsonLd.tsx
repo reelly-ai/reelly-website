@@ -26,7 +26,7 @@ const organization = {
     { "@type": "Person", name: "Vitalii Ryzhak", jobTitle: "Co-founder and CEO", image: `${PHOTO}66d77314275ebf326d39a6e7_Ellipse-955.avif` },
     { "@type": "Person", name: "Vitalii Shevchuk", jobTitle: "Co-founder and CPO", image: `${PHOTO}66d77314a10aa108c5c0a06b_Ellipse-955-2.avif` },
   ],
-  award: "Property Finder Awards 2025: Proptech Company of the Year, First Runner-Up",
+  award: "First Runner-Up, Proptech Company of the Year 2025, Property Finder Awards",
   sameAs: [
     "https://www.linkedin.com/company/reelly-ai/",
     "https://www.instagram.com/reelly.ai",
@@ -46,7 +46,7 @@ export default function AboutJsonLd({ name, description }: { name: string; descr
         name,
         description,
         inLanguage: "en",
-        primaryImageOfPage: `${SITE}/about/share.jpg`,
+        primaryImageOfPage: { "@type": "ImageObject", url: `${SITE}/about/share.jpg`, width: 1200, height: 630 },
         about: { "@id": organization["@id"] },
         publisher: { "@id": organization["@id"] },
       },

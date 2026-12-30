@@ -1,6 +1,6 @@
 // Product screens for the About page, redrawn from the Reelly interface so that they stay sharp and readable
-// on a phone. All data is an example: the project, the companies and the people are fictional (the same
-// example project as on /for-developer). Never put real prices, agents or clients here: they go out of date.
+// on a phone. All data is an example: the project, the companies and the people are fictional (in the style of
+// the examples on /for-developer). Never put real prices, agents or clients here: they go out of date.
 import { BrandMark } from "@/app/_sections/McpInstallModal";
 import "./Screens.css";
 
@@ -105,7 +105,6 @@ export const ProjectScreen = () => (
     <div className="rsc-gallery">
       <img src={`${IMG}exterior.webp`} alt="" loading="lazy" width={793} height={346} />
       <img src={`${IMG}interior.webp`} alt="" loading="lazy" width={533} height={450} />
-      <img src={`${IMG}pool.webp`} alt="" loading="lazy" width={533} height={450} />
     </div>
     <div className="rsc-body">
       <span>Palm Jumeirah, Dubai</span>
@@ -140,7 +139,7 @@ export const OfferScreen = () => (
       <span>Verrane Residences / Typical units</span>
     </div>
     <div className="rsc-sheet rsc-cover">
-      <img src={`${IMG}tower.webp`} alt="" loading="lazy" width={594} height={556} />
+      <img src={`${IMG}exterior.webp`} alt="" loading="lazy" width={594} height={556} />
       <span className="rsc-by">Presentation prepared by Crestline Realty</span>
       <div className="rsc-agent">
         <span className="rsc-ava">OH</span>
