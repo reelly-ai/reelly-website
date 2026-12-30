@@ -1,4 +1,5 @@
-import { BrandMark } from "@/app/_sections/McpInstallModal";
+import type { ReactNode } from "react";
+import { AgentScreen, BrmScreen, ChatScreen, FiltersScreen, OfferScreen, ProjectScreen } from "./Screens";
 import "./About.css";
 
 const WHATSAPP = "https://wa.me/971585930745";
@@ -18,29 +19,15 @@ const founders = [
   { name: "Vitalii Shevchuk", role: "Co-founder and CPO", photo: "66d77314a10aa108c5c0a06b_Ellipse-955-2.avif" },
 ];
 
-const agentSteps = [
-  { title: "Search", text: "Off-plan projects in one database" },
-  { title: "Compare", text: "Prices, units and payment plans" },
-  { title: "Offer", text: "Ready to send to your client" },
-];
-
-const developerSteps = [
-  { title: "Your project", text: "Listed on Reelly" },
-  { title: "Agents", text: "Can open it and prepare offers" },
-  { title: "Reelly BRM", text: "Shows how agents respond" },
-];
-
-const Path = ({ steps, look }: { steps: { title: string; text: string }[]; look: string }) => (
-  <div className={`rab-path ${look}`}>
-    <ol>
-      {steps.map((s) => (
-        <li key={s.title}>
-          <strong>{s.title}</strong>
-          <span>{s.text}</span>
-        </li>
-      ))}
-    </ol>
-  </div>
+const Feature = ({ title, text, children }: { title: string; text: string; children: ReactNode }) => (
+  <figure className="rab-feature">
+    <figcaption>
+      <h4>{title}</h4>
+      <span>{text}</span>
+    </figcaption>
+    {/* Example data must not end up in the text that Google shows under the link. */}
+    <div data-nosnippet="">{children}</div>
+  </figure>
 );
 
 const WhatsAppButton = ({ place }: { place: string }) => (
@@ -65,7 +52,7 @@ export default function About() {
             </p>
             <WhatsAppButton place="hero" />
           </div>
-          <img src="/about/reelly-icon-3d-silver.webp" width={972} height={902} alt="" className="rab-icon" />
+          <img src="/about/reelly-icon-3d-silver.webp" width={972} height={902} alt="Reelly logo icon in silver" fetchPriority="high" className="rab-icon" />
         </div>
       </section>
 
@@ -101,34 +88,52 @@ export default function About() {
       <section className="rab-sec rab-surface" aria-labelledby="what-title">
         <div className="rab-w">
           <h2 id="what-title">One platform, two sides</h2>
-          <div className="rab-two">
-            <article className="rab-card">
-              <div className="rab-card-text">
-                <h3>For agents</h3>
-                <p>
-                  Search off-plan projects in all seven emirates. Compare prices, units and payment plans. Prepare an
-                  offer for your client. Reelly is free for agents.
-                </p>
-                <a href="https://app.reelly.ai/auth/signup" className="rab-link">
-                  Create a free account
-                </a>
-              </div>
-              <Path steps={agentSteps} look="rab-path-light" />
-            </article>
-            <article className="rab-card">
-              <div className="rab-card-text">
-                <h3>For developers</h3>
-                <p>
-                  List your projects for free. Pay for promotion if you want more agents to see them. Reelly BRM shows
-                  how agents respond to your projects.
-                </p>
-                <a href="/for-developer" className="rab-link">
-                  See Reelly for developers
-                </a>
-              </div>
-              <Path steps={developerSteps} look="rab-path-bright" />
-            </article>
+          <div className="rab-side">
+            <div className="rab-side-head">
+              <h3>For real estate agents</h3>
+              <p>
+                Search off-plan projects in all seven emirates. Compare prices, units and payment plans. Prepare an offer
+                for your client. Reelly is free for agents.
+              </p>
+              <a href="https://app.reelly.ai/auth/signup" className="rab-link">
+                Create a free account
+              </a>
+            </div>
+            <Feature title="Project filters" text="Set the client's budget, unit type and down payment. See what fits.">
+              <FiltersScreen />
+            </Feature>
+            <div className="rab-pair">
+              <Feature title="Project profile" text="Photos, prices, units and documents on one page.">
+                <ProjectScreen />
+              </Feature>
+              <Feature title="Sales offer" text="A PDF for the client with the agent's own name and contacts.">
+                <OfferScreen />
+              </Feature>
+            </div>
           </div>
+          <div className="rab-side">
+            <div className="rab-side-head">
+              <h3>For developers</h3>
+              <p>
+                List your projects for free. Pay for promotion if you want more agents to see them. Reelly BRM shows how
+                agents respond to your projects.
+              </p>
+              <a href="/for-developer" className="rab-link">
+                See Reelly for developers
+              </a>
+            </div>
+            <div className="rab-pair rab-stage">
+              <Feature title="Reelly BRM" text="Visits, offers and contact requests for your project.">
+                <BrmScreen />
+              </Feature>
+              <Feature title="Agent profile" text="What the agent looks for and does.">
+                <AgentScreen />
+              </Feature>
+            </div>
+          </div>
+          <p className="rab-note">
+            Screens show example data. The project, the companies and the people are not real.
+          </p>
           <p className="rab-under">
             Reelly also offers a paid data API for websites and software.{" "}
             <a href="/api-extended" className="rab-link">
@@ -151,20 +156,9 @@ export default function About() {
               How to connect
             </a>
           </div>
-          <figure className="rab-ask">
-            <figcaption>Example question</figcaption>
-            <blockquote>Show me 2-bedroom projects in Dubai Marina under{" "}
-              <span className="rab-nb">AED 3 million.</span>
-            </blockquote>
-            <div className="rab-apps">
-              <span>
-                <BrandMark which="claude" size={20} /> Claude
-              </span>
-              <span>
-                <BrandMark which="chatgpt" size={20} /> ChatGPT
-              </span>
-            </div>
-          </figure>
+          <div data-nosnippet="">
+            <ChatScreen />
+          </div>
         </div>
       </section>
 
@@ -200,7 +194,7 @@ export default function About() {
           <ul className="rab-founders">
             {founders.map((f) => (
               <li key={f.name}>
-                <img src={CDN + f.photo} width={781} height={780} loading="lazy" alt="" />
+                <img src={CDN + f.photo} width={781} height={780} loading="lazy" alt={`${f.name}, ${f.role} of Reelly`} />
                 <strong>{f.name}</strong>
                 <span>{f.role}</span>
               </li>

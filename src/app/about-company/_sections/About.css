@@ -42,32 +42,24 @@
 .rab .rab-market + .rab-note { margin-top: 0; }
 
 /* 3. Two sides */
-.rab .rab-two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 48px; }
-.rab .rab-card { display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; background: #FFFFFF; border: 1px solid var(--line); border-radius: 16px; }
-.rab .rab-card-text { padding: 32px 32px 0; }
-.rab .rab-card p { margin: 12px 0 16px; }
-.rab .rab-path { height: 360px; margin-top: 32px; overflow: hidden; }
-.rab .rab-path { display: flex; align-items: center; justify-content: center; padding: 24px 32px; }
-.rab .rab-path-light { background: var(--blue-soft); }
-.rab .rab-path-light li { border: 1px solid var(--line); }
-.rab .rab-path-bright {
+.rab .rab-side { margin-top: 48px; }
+.rab .rab-side + .rab-side { margin-top: 80px; }
+.rab .rab-side-head { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 24px; align-items: start; margin-bottom: 32px; }
+.rab .rab-side-head h3 { grid-row: span 2; }
+.rab .rab-side-head .rab-link { justify-self: start; }
+.rab .rab-pair { display: grid; grid-template-columns: 7fr 5fr; gap: 24px; margin-top: 32px; }
+.rab .rab-feature { display: flex; flex-direction: column; min-width: 0; }
+.rab .rab-feature > :last-child { flex: 1; display: grid; min-width: 0; }
+.rab .rab-feature figcaption { margin-bottom: 16px; }
+.rab .rab-feature figcaption h4 { font-family: inherit; margin: 0; letter-spacing: 0; font-size: 20px; line-height: 1.3; font-weight: 600; color: var(--ink); }
+.rab .rab-stage { margin-top: 0; padding: 32px; border-radius: 16px;
   background: radial-gradient(46% 78% at 100% 0%,#BEF526 0%,#35D0A0 36%,#35D0A000 78%),linear-gradient(135deg,#6208FF,#3C5DFF 70%); }
-.rab .rab-path ol { width: 100%; max-width: 340px; display: grid; gap: 28px; }
-.rab .rab-path li { position: relative; background: #FFFFFF; border-radius: 12px; padding: 14px 20px; }
-.rab .rab-path li:not(:last-child)::after { content: ""; position: absolute; left: 50%; top: 100%; width: 2px; height: 28px; background: #FFFFFF; }
-.rab .rab-path-light li:not(:last-child)::after { top: calc(100% + 1px); background: #C9CBD6; }
-.rab .rab-path strong { display: block; font-size: 16px; font-weight: 600; color: var(--ink); }
-.rab .rab-path span { font-size: 14px; font-weight: 500; color: var(--muted); }
+.rab .rab-stage figcaption, .rab .rab-stage figcaption h4 { color: #FFFFFF; }
 .rab .rab-under { margin-top: 32px; }
 
 /* 4. Assistants */
 .rab .rab-chat { display: grid; grid-template-columns: 1fr 1fr; gap: 48px 96px; align-items: center; }
 .rab .rab-chat .rab-link { display: inline-block; margin-top: 24px; }
-.rab .rab-ask { background: #09090B; color: #D7D8E0; border-radius: 16px; padding: 40px; }
-.rab .rab-ask figcaption { font-size: 14px; font-weight: 500; color: #9A9BA6; }
-.rab .rab-ask blockquote { font-size: 28px; line-height: 1.3; font-weight: 600; letter-spacing: -.01em; color: #FFFFFF; margin: 16px 0 48px; }
-.rab .rab-apps { display: flex; gap: 32px; font-weight: 600; font-size: 16px; }
-.rab .rab-apps span { display: inline-flex; align-items: center; gap: 8px; }
 
 /* 5. Numbers */
 .rab .rab-tint { background: radial-gradient(50% 90% at 0% 0%,#E3D6FF,transparent 75%),radial-gradient(50% 90% at 100% 0%,#DDF8D2,transparent 75%),radial-gradient(60% 90% at 50% 0%,#D9E2FF,transparent 80%),#FFFFFF; }
@@ -94,6 +86,7 @@
   .rab .rab-sec { padding: 64px 0; }
   .rab .rab-hero { padding: 136px 0 64px; }
   .rab .rab-hero-grid, .rab .rab-why, .rab .rab-chat, .rab .rab-people, .rab .rab-contact { grid-template-columns: 1fr; gap: 40px; }
+  .rab .rab-pair { grid-template-columns: 1fr; }
   .rab .rab-icon { max-width: 300px; justify-self: center; }
   .rab .rab-numbers { grid-template-columns: 1fr 1fr; gap: 40px 24px; }
 }
@@ -101,18 +94,16 @@
   .rab-w { padding: 0 16px; }
   .rab h1 { font-size: 36px; line-height: 1.12; }
   .rab h2 { font-size: 30px; line-height: 1.15; }
-  .rab .rab-two { grid-template-columns: 1fr; margin-top: 32px; }
-  .rab .rab-card-text { padding: 24px 24px 0; }
   .rab h3 { font-size: 24px; }
-  .rab .rab-path { height: auto; margin-top: 24px; padding: 24px; }
-  .rab .rab-path ol { gap: 16px; }
-  .rab .rab-path li { padding: 10px 16px; }
-  .rab .rab-path li:not(:last-child)::after { height: 16px; }
+  .rab .rab-side { margin-top: 32px; }
+  .rab .rab-side + .rab-side { margin-top: 56px; }
+  .rab .rab-side-head { grid-template-columns: 1fr; }
+  .rab .rab-side-head h3 { grid-row: auto; }
+  .rab .rab-stage { padding: 24px 12px 12px; }
+  .rab .rab-stage figcaption { padding: 0 4px; }
   .rab .rab-market dd { font-size: 40px; }
   .rab .rab-numbers dd { font-size: 36px; }
-  .rab .rab-ask { padding: 24px; }
-  .rab .rab-ask blockquote { font-size: 20px; margin-bottom: 32px; }
-  .rab .rab-founders { gap: 24px; }
+      .rab .rab-founders { gap: 24px; }
   .rab .rab-founders li { flex: 1 1 130px; }
   .rab .rab-founders img { width: 128px; }
   .rab .rab-hero .rab-btn, .rab .rab-contact .rab-btn { width: 100%; }

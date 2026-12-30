@@ -2,22 +2,21 @@ import type { Metadata } from "next";
 import LegacyWebflow, { type LegacyPage } from "@/components/LegacyWebflow";
 import Navbar from "@/components/webflow/Navbar";
 import About from "./_sections/About";
+import AboutJsonLd from "./_sections/AboutJsonLd";
 import Footer from "@/components/webflow/Footer";
 
+const TITLE = "About Reelly | Off-Plan Property Platform in Dubai, UAE";
+const DESCRIPTION =
+  "Reelly is a Dubai property technology company. Agents find UAE off-plan projects and prepare offers. Developers show projects to agents. Meet the company.";
+const IMAGE = { url: "/about/share.jpg", width: 1200, height: 630, alt: "Reelly connects UAE developers and real estate agents" };
+
 export const metadata: Metadata = {
-  "alternates": { "canonical": "/about-company" },
-  "title": "About Reelly | Property technology company in Dubai",
-  "description": "Reelly connects UAE developers and real estate agents. Learn who we are, what we do, who runs the company and how to contact us.",
-  "openGraph": {
-    "title": "About Reelly | Property technology company in Dubai",
-    "description": "Reelly connects UAE developers and real estate agents. Learn who we are, what we do, who runs the company and how to contact us.",
-    "type": "website"
-  },
-  "twitter": {
-    "card": "summary_large_image",
-    "title": "About Reelly | Property technology company in Dubai",
-    "description": "Reelly connects UAE developers and real estate agents. Learn who we are, what we do, who runs the company and how to contact us."
-  }
+  alternates: { canonical: "/about-company" },
+  title: TITLE,
+  description: DESCRIPTION,
+  robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
+  openGraph: { title: TITLE, description: DESCRIPTION, type: "website", url: "/about-company", siteName: "Reelly", locale: "en_US", images: [IMAGE] },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: [IMAGE] },
 };
 
 const page: LegacyPage = {
@@ -93,13 +92,25 @@ const page: LegacyPage = {
   ]
 };
 
+// webflow.css loads Inter as six .otf files (about 900 KB). This page replaces them with one 49 KB file (Inter, OFL),
+// so the text appears faster. The rules must come after webflow.css, that is why they are not in About.css.
+const FONT = "/about/inter-latin.woff2";
+const fontCss = [300, 400, 500, 600, 700]
+  .map((w) => `@font-face{font-family:Inter;src:url(${FONT}) format("woff2");font-weight:${w};font-style:normal;font-display:swap}`)
+  .join("");
+
 export default function Page() {
   return (
     <div className={page.bodyClass}>
+      <link rel="preload" href={FONT} as="font" type="font/woff2" crossOrigin="anonymous" />
       <Navbar />
       <About />
+      <AboutJsonLd name={TITLE} description={DESCRIPTION} />
       <Footer />
       <LegacyWebflow {...page} />
+      <style href="about-inter" precedence="default">
+        {fontCss}
+      </style>
     </div>
   );
 }

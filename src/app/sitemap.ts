@@ -20,10 +20,13 @@ function routes(dir: string, prefix = ""): string[] {
   return out;
 }
 
+// Pages with a known date of the last real change to the content. Update it together with the page.
+const UPDATED: Record<string, string> = { "/about-company": "2026-12-30" };
+
 // Only real dates: Google ignores lastmod when it is not accurate.
 function lastModified(route: string): string | undefined {
   if (route === "/blog") return posts.map((p) => p.date).sort().at(-1);
-  if (!route.startsWith(POST)) return undefined;
+  if (!route.startsWith(POST)) return UPDATED[route];
   const post = posts.find((p) => POST + p.slug === route);
   if (!post) throw new Error(`${route} is missing in src/lib/posts.ts`);
   return post.updated ?? post.date;
